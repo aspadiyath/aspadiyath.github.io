@@ -8,12 +8,12 @@
 
 <Tool id="critcon-index">
 
-<section id="related-papers">
+<section id="related-papers" data-toc>
     <h2>Related Papers</h2>
     <RelatedPapers tool="critcon-index" />
 </section>
 
-<section id="overview">
+<section id="overview" data-toc>
     <h2>Overview</h2>
     <p>
         The Critical Reflection and Agency in Computing Index, also called the Critical Computing Index (CCI), provides computing educators with a theoretically-grounded
@@ -22,7 +22,7 @@
     </p>
 </section>
 
-<section id="framework">
+<section id="framework" data-toc="Framework">
     <h2>Theoretical Framework: Critically Conscious Computing</h2>
     <p>
         The index is grounded in <strong>Critically Conscious Computing</strong>, a framework inspired by Paulo Freire's concept of
@@ -46,7 +46,7 @@
     </p>
 </section>
 
-<section id="full-index">
+<section id="full-index" data-toc="Full index">
     <h2>Full Index</h2>
     <p>The index consists of 31 Likert-scale items distributed across two main constructs. We recommend administering with a 6-point Likert scale (Strongly Disagree to Strongly Agree).</p>
 
@@ -171,7 +171,7 @@
     </div>
 </section>
 
-<section id="usage">
+<section id="usage" data-toc="How to use it">
     <h2>How to Use It</h2>
 
     <h3>Administration</h3>
@@ -252,7 +252,7 @@
 
 
 
-<section id="citation">
+<section id="citation" data-toc="How to cite">
     <h2>How to Cite</h2>
 
     <h3>Development Paper</h3>
@@ -274,7 +274,7 @@
     </div>
 </section>
 
-<section id="limitations">
+<section id="limitations" data-toc="Limitations">
     <h2>Limitations & Considerations</h2>
     <ul>
         <li><strong>Geographic scope:</strong> Validated with U.S.-based computing students and professionals; generalizability to other cultural contexts may require additional validation.</li>
@@ -283,7 +283,7 @@
     </ul>
 </section>
 
-<section id="contact">
+<section id="contact" data-toc="Questions">
     <h2>Questions or Feedback?</h2>
     <p>
         If you're using this index in your research or have questions about implementation and analysis,
@@ -296,6 +296,7 @@
 <style>
     section {
         margin-bottom: 2.5em;
+        scroll-margin-top: 1.5em;
     }
 
     h2 {

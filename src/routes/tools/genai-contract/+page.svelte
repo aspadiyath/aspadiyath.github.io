@@ -8,12 +8,12 @@
 
 <Tool id="genai-contract">
 
-<section id="related-paper">
+<section id="related-paper" data-toc>
     <h2>Related Paper</h2>
     <RelatedPapers tool="genai-contract" />
 </section>
 
-<section id="overview">
+<section id="overview" data-toc>
     <h2>Overview</h2>
     <p>
         The GenAI Contract is a structured reflection tool designed to scaffold students' decision-making about when and how to use Generative AI while learning programming. Rather than prohibiting or mandating use, it helps students articulate their own learning goals and create personalized guidelines aligned with those goals.
@@ -23,7 +23,7 @@
     </p>
 </section>
 
-<section id="theory">
+<section id="theory" data-toc="Theory">
     <h2>Theoretical Grounding</h2>
     <p>The intervention draws from three frameworks:</p>
     <ul>
@@ -33,7 +33,7 @@
     </ul>
 </section>
 
-<section id="materials">
+<section id="materials" data-toc>
     <h2>Materials</h2>
     <p>The intervention consists of four reflection prompts distributed across eleven weeks:</p>
 
@@ -84,7 +84,7 @@
     </p>
 </section>
 
-<section id="homework-header">
+<section id="homework-header" data-toc="Homework header">
     <h2>Homework Header Integration</h2>
     <p>
         In our Winter 2026 implementation, we added the following prompt to the top of every homework file to keep the contract visible between reflection checkpoints:
@@ -97,14 +97,14 @@
     </p>
 </section>
 
-<section id="grading">
+<section id="grading" data-toc>
     <h2>Grading</h2>
     <p>
         Each reflection was worth a small number of completion points (approximately 1.5% of the final grade total). We graded for <strong>completion, never for content</strong>. Students should feel free to write honestly without fear of judgment.
     </p>
 </section>
 
-<section id="context">
+<section id="context" data-toc="Course context">
     <h2>Course Context</h2>
     <p>
         This intervention was implemented in an intermediate Python programming course ("Data-Oriented Programming") at the University of Michigan. The course enrolled N=217 students across approximately 60% Information Science majors, 10% Computer Science majors, and 30% from other programs.
@@ -114,7 +114,7 @@
     </p>
 </section>
 
-<section id="adaptation">
+<section id="adaptation" data-toc="Adapting it">
     <h2>Adapting This Intervention</h2>
     <p>
         This intervention is student-centered and not tied to specific course content, making it adaptable to any programming course regardless of language, level, or student population. Key adaptation considerations:
@@ -127,7 +127,7 @@
     </ul>
 </section>
 
-<section id="citation">
+<section id="citation" data-toc="How to cite">
     <h2>How to Cite</h2>
     <div class="citation-box">
         Aadarsh Padiyath, Jessica Shen, and Barbara Ericson. 2026.
@@ -137,7 +137,7 @@
     </div>
 </section>
 
-<section id="contact">
+<section id="contact" data-toc="Questions">
     <h2>Questions or Feedback?</h2>
     <p>
         If you're using this intervention in your course or have questions about implementation,
@@ -150,6 +150,7 @@
 <style>
     section {
         margin-bottom: 2.5em;
+        scroll-margin-top: 1.5em;
     }
 
     h2 {

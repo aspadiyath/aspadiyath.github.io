@@ -69,7 +69,7 @@
 
 <section id="publications">
     {#each years as year}
-        <h2>{getYearHeader(year)}</h2>
+        <h2 id="year-{year}">{getYearHeader(year)}</h2>
         <div class="pub-cards">
             {#each publicationsByYear[year] as publication}
                 <div class="item-list">
@@ -91,6 +91,11 @@
         margin-bottom: 0.65em;
         padding-bottom: 0.4em;
         border-bottom: 1px solid var(--border-color);
+        scroll-margin-top: 1.5em;
+    }
+
+    #in-progress {
+        scroll-margin-top: 1.5em;
     }
 
     #in-progress h2 {
