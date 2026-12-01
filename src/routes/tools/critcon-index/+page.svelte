@@ -64,7 +64,7 @@
             <div class="subscale">
                 <div class="subscale-group">
                     <h5>Standalone Items</h5>
-                    <ol class="item-list">
+                    <ol class="items">
                         <li>Computing should inform, not replace, human decision-making.</li>
                         <li>We should prioritize computational solutions over human judgment. <span class="reverse">(R)</span></li>
                     </ol>
@@ -72,7 +72,7 @@
 
                 <div class="subscale-group">
                     <h5>Techno-Solutionism <span class="reliability">(4 items, α = .79)</span></h5>
-                    <ol class="item-list" start="3">
+                    <ol class="items" start="3">
                         <li>With enough resources, computing technologies can solve any problem. <span class="reverse">(R)</span></li>
                         <li>Datasets that are large enough can overcome any bias in collection. <span class="reverse">(R)</span></li>
                         <li>Biases in datasets can always be corrected with the right techniques. <span class="reverse">(R)</span></li>
@@ -82,7 +82,7 @@
 
                 <div class="subscale-group">
                     <h5>Valuing Marginalized Perspectives <span class="reliability">(2 items, α = .63)</span></h5>
-                    <ol class="item-list" start="7">
+                    <ol class="items" start="7">
                         <li>Considering issues of social justice should be a fundamental consideration in the design and development of any computing system.</li>
                         <li>Developing computer software for public use requires input from marginalized groups.</li>
                     </ol>
@@ -98,7 +98,7 @@
             <div class="subscale">
                 <div class="subscale-group">
                     <h5>Valuing Ethics Training <span class="reliability">(7 items, α = .89)</span></h5>
-                    <ol class="item-list">
+                    <ol class="items">
                         <li>The social impacts of software.</li>
                         <li>The environmental impacts of software.</li>
                         <li>Legal considerations in software development.</li>
@@ -111,7 +111,7 @@
 
                 <div class="subscale-group">
                     <h5>Valuing Technical Training <span class="reliability">(comparison items)</span></h5>
-                    <ol class="item-list" start="8">
+                    <ol class="items" start="8">
                         <li>Computer architectures. <span class="comparison">(0)</span></li>
                         <li>Databases. <span class="comparison">(0)</span></li>
                         <li>Technical programming skills. <span class="comparison">(0)</span></li>
@@ -139,7 +139,7 @@
             <div class="subscale">
                 <div class="subscale-group">
                     <h5>Personal Effectiveness <span class="reliability">(5 items, α = .89)</span></h5>
-                    <ol class="item-list">
+                    <ol class="items">
                         <li>I have a good understanding of the important ethical and social impacts to consider when developing software.</li>
                         <li>I am able to participate in discussions about ethics and social impacts of computing.</li>
                         <li>I am confident in my own ability to uphold ethical conduct in software development.</li>
@@ -150,7 +150,7 @@
 
                 <div class="subscale-group">
                     <h5>System Responsiveness <span class="reliability">(4 items, α = .84)</span></h5>
-                    <ol class="item-list" start="6">
+                    <ol class="items" start="6">
                         <li>There are processes within workplaces to handle reported ethical computing violations or concerns.</li>
                         <li>When I talk about ethical computing issues, my peers usually pay attention.</li>
                         <li>Software development professionals are allowed to have a say about ethical computing concerns at their workplaces.</li>
@@ -161,7 +161,7 @@
         </div>
     </div>
 
-    <div class="legend">
+    <div class="boxed legend">
         <h4>Legend</h4>
         <ul>
             <li><span class="reverse">(R)</span> = Reverse-coded item (higher scores indicate less critical reflection)</li>
@@ -207,6 +207,7 @@
 
     <h3>Terminology</h3>
     <p>When reporting results, we recommend using the following terms consistently:</p>
+    <div class="table-box">
     <table class="terminology-table">
         <thead>
             <tr>
@@ -248,6 +249,7 @@
             </tr>
         </tbody>
     </table>
+    </div>
 </section>
 
 
@@ -256,7 +258,7 @@
     <h2>How to Cite</h2>
 
     <h3>Development Paper</h3>
-    <div class="citation-box">
+    <div class="boxed citation-box">
         Aadarsh Padiyath, Mark Guzdial, and Barbara Ericson. 2025.
         Development of the Critical Reflection and Agency in Computing Index.
         In <em>Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI '25)</em>,
@@ -265,7 +267,7 @@
     </div>
 
     <h3>Validation Paper</h3>
-    <div class="citation-box">
+    <div class="boxed citation-box">
         Aadarsh Padiyath, Casey Fiesler, Mark Guzdial, and Barbara Ericson. 2025.
         Validation of the Critical Reflection and Agency in Computing Index: Do Computing Ethics Courses Make a Difference?
         In <em>ACM Conference on International Computing Education Research V.1 (ICER 2025 Vol. 1)</em>,
@@ -294,189 +296,177 @@
 </Tool>
 
 <style>
-    section {
-        margin-bottom: 2.5em;
-        scroll-margin-top: 1.5em;
-    }
-
-    h2 {
-        margin-top: 1.5em;
-        margin-bottom: 0.8em;
-        border-bottom: 1px solid var(--border-color);
-        padding-bottom: 0.3em;
-    }
-
     h3 {
-        margin-top: 1.2em;
+        margin-top: 1.4em;
         margin-bottom: 0.5em;
-        color: var(--text-color);
     }
 
     h4 {
-        margin-top: 0.8em;
-        margin-bottom: 0.3em;
+        margin-top: 0;
+        margin-bottom: 0.4em;
     }
 
-    h5 {
-        margin-top: 1em;
-        margin-bottom: 0.5em;
-        font-size: 0.95em;
-        color: var(--text-muted);
-    }
-
+    /* Framework */
     .framework-list {
         padding-left: 1.5em;
     }
 
     .framework-list li {
-        margin-bottom: 0.8em;
+        margin-bottom: 0.7em;
         line-height: 1.6;
     }
 
+    /* Full index: each question block is a grouped box with divider rows */
     .construct-section {
         margin-bottom: 2em;
     }
 
-    .construct-section > h3 {
-        background-color: var(--surface);
-        padding: 0.5em 0.8em;
-        border-radius: var(--roundedness);
-        margin-bottom: 0.5em;
-    }
-
     .question-block {
-        margin: 1.5em 0;
+        border: 1px solid var(--border-color);
+        border-radius: 0.55em;
+        background: var(--surface);
+        overflow: hidden;
+        margin: 1em 0;
     }
 
     .question-prompt {
-        background-color: var(--light-link-color);
-        padding: 1em;
-        border-radius: var(--roundedness);
-        margin-bottom: 1em;
-        font-style: italic;
-        border-left: 4px solid var(--link-color);
+        padding: 0.9em 1.1em;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border-color);
+        font-size: 0.95em;
     }
 
     .question-prompt strong {
-        font-style: normal;
-    }
-
-    .subscale {
-        background-color: var(--surface);
-        padding: 1em;
-        margin: 1em 0;
-        border-radius: var(--roundedness);
-        border-left: 4px solid var(--border-color);
+        display: block;
+        font-size: 0.78em;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        margin-bottom: 0.2em;
     }
 
     .subscale-group {
-        margin: 1em 0;
-        padding-left: 0.5em;
-    }
-
-    .subscale-group h5 {
+        padding: 0.9em 1.1em;
         border-bottom: 1px solid var(--border-color);
-        padding-bottom: 0.3em;
     }
 
-    .item-list {
-        margin: 0.5em 0;
-        padding-left: 2em;
+    .subscale-group:last-child {
+        border-bottom: none;
     }
 
-    .item-list li {
-        margin-bottom: 0.6em;
+    h5 {
+        margin: 0 0 0.4em;
+        font-size: 0.95em;
+        font-weight: 500;
+    }
+
+    .items {
+        margin: 0;
+        padding-left: 1.75em;
+    }
+
+    .items li {
+        margin-bottom: 0.4em;
         line-height: 1.5;
     }
 
+    /* Tags: same small pills used elsewhere on the site */
+    .reverse,
+    .comparison {
+        display: inline-block;
+        font-size: 0.8em;
+        font-weight: 500;
+        padding: 0 0.4em;
+        border-radius: 0.3em;
+        white-space: nowrap;
+        vertical-align: 0.05em;
+    }
+
     .reverse {
-        color: #dc3545;
-        font-weight: 600;
-        font-size: 0.85em;
+        background: var(--light-link-color);
+        color: var(--link-color);
     }
 
     .comparison {
+        background: var(--bg);
+        border: 1px solid var(--border-color);
         color: var(--text-muted);
-        font-weight: 600;
-        font-size: 0.85em;
     }
 
     .reliability {
         color: var(--text-muted);
         font-weight: normal;
-        font-size: 0.85em;
+        font-size: 0.875em;
     }
 
     .legend {
-        background-color: var(--surface);
-        padding: 1em;
-        margin-top: 2em;
-        border-radius: var(--roundedness);
-        border: 1px solid var(--border-color);
-    }
-
-    .legend h4 {
-        margin-top: 0;
-        margin-bottom: 0.5em;
+        margin-top: 1.5em;
+        font-size: 0.95em;
     }
 
     .legend ul {
         margin: 0;
-        padding-left: 1.5em;
+        padding-left: 1.25em;
     }
 
     .legend li {
-        margin-bottom: 0.3em;
+        margin-bottom: 0.25em;
+    }
+
+    /* Terminology table: grouped box with divider rows */
+    .table-box {
+        border: 1px solid var(--border-color);
+        border-radius: 0.55em;
+        background: var(--surface);
+        overflow-x: auto;
+        margin: 1em 0;
     }
 
     .terminology-table {
         width: 100%;
         border-collapse: collapse;
-        margin: 1em 0;
         font-size: 0.95em;
     }
 
     .terminology-table th,
     .terminology-table td {
-        border: 1px solid var(--border-color);
-        padding: 0.6em 0.8em;
+        padding: 0.7em 1em;
         text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .terminology-table tr:last-child td {
+        border-bottom: none;
     }
 
     .terminology-table th {
-        background-color: var(--surface);
+        font-size: 0.78em;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        background: var(--bg);
     }
 
     .terminology-table td:first-child {
         white-space: nowrap;
     }
 
-    .citation-box {
-        background-color: var(--surface);
-        padding: 1.5em;
-        margin-bottom: 1.5em;
-        border-radius: var(--roundedness);
-        border: 1px solid var(--border-color);
-        font-family: 'Georgia', serif;
-        line-height: 1.6;
-    }
-
+    /* Citations */
     #citation h3 {
         font-size: 1em;
-        margin-top: 1em;
-        margin-bottom: 0.5em;
+        font-weight: 500;
         color: var(--text-muted);
-        font-weight: 600;
+        margin-top: 1em;
+        margin-bottom: 0.4em;
     }
 
-
-
-
-    ul {
-        line-height: 1.8;
-    }
-
-    li {
-        margin-bottom: 0.5em;
+    .citation-box {
+        line-height: 1.6;
+        font-size: 0.95em;
+        margin-top: 0;
+        margin-bottom: 1.25em;
     }
 </style>

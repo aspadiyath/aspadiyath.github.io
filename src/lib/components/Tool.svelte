@@ -26,7 +26,9 @@
 
     <hr />
 
-    <slot></slot>
+    <div class="tool-body">
+        <slot></slot>
+    </div>
 {:else}
     <p>Tool not found: {id}</p>
 {/if}
@@ -50,6 +52,21 @@
 
     .tool-type {
         font-style: italic;
+    }
+
+    /* Shared by every tool page */
+    .tool-body :global(section) {
+        margin-bottom: 2.25em;
+        scroll-margin-top: 1.5em;
+    }
+
+    .tool-body :global(ul),
+    .tool-body :global(ol) {
+        line-height: 1.7;
+    }
+
+    .tool-body :global(li) {
+        margin-bottom: 0.4em;
     }
 
     .tool-description {

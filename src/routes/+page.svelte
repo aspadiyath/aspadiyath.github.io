@@ -35,8 +35,6 @@
     publish work in Computing Education and Human-Computer Interaction communities.
 </p>
 
-<hr />
-
 <section id="projects">
     <h2>Research Projects</h2>
     {#each sortedProjects as project}
@@ -48,16 +46,5 @@
 <style>
     #projects {
         margin-top: 30px;
-    }
-
-    #projects h2 {
-        font-size: 0.78em;
-        font-weight: 600;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--text-muted);
-        margin-bottom: 1em;
-        border-bottom: none;
-        padding-bottom: 0;
     }
 </style>

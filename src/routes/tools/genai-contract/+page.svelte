@@ -37,49 +37,42 @@
     <h2>Materials</h2>
     <p>The intervention consists of four reflection prompts distributed across eleven weeks:</p>
 
-    <table class="materials-table">
-        <thead>
-            <tr>
-                <th>#</th>
-                <th>Component</th>
-                <th>Timing</th>
-                <th>Description</th>
-                <th>Link</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>1</td>
-                <td>Contract Template — Steps 1 &amp; 2</td>
-                <td>Week 2</td>
-                <td>Students articulate learning goals (Step 1) and create personal GenAI usage guidelines (Step 2).</td>
-                <td><a href="https://docs.google.com/document/d/1yEyr4tNz69HRgy55hUAgE5rBMP1A2PLEC82vzGa-1zY/copy">Make a copy</a></td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Student Examples</td>
-                <td>Week 2 (optional)</td>
-                <td>Sample goals and guidelines from our Fall 2025 implementation, organized by student goal type.</td>
-                <td><a href="https://docs.google.com/spreadsheets/d/185iut_rWdwPHh_xIvdQAsmqBVhZIw9swI1DuYfsb9KE/copy">Make a copy</a></td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Contract Template — Step 3</td>
-                <td>Week 5 (post-Midterm 1)</td>
-                <td>Students describe actual usage, evaluate goal alignment, and revise guidelines.</td>
-                <td><a href="https://docs.google.com/document/d/1TiYQ0NTanFO4uYl5yUcaCN0iqg6I83f_fgc07c7c2q0/copy">Make a copy</a></td>
-            </tr>
-            <tr>
-                <td>4</td>
-                <td>Contract Template — Step 4</td>
-                <td>Week 11 (post-Midterm 2)</td>
-                <td>Final reflection on the semester, including what they learned about themselves as learners.</td>
-                <td><a href="https://docs.google.com/document/d/16_2hDylo8uewejp5w14J11w9098NEH-mADrunDjmKQ0/copy">Make a copy</a></td>
-            </tr>
-        </tbody>
-    </table>
+    <div class="item-list">
+        <div class="row">
+            <div class="row-head">
+                <strong>Contract Template — Steps 1 &amp; 2</strong>
+                <a href="https://docs.google.com/document/d/1yEyr4tNz69HRgy55hUAgE5rBMP1A2PLEC82vzGa-1zY/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 2</div>
+            <p>Students articulate learning goals (Step 1) and create personal GenAI usage guidelines (Step 2).</p>
+        </div>
+        <div class="row">
+            <div class="row-head">
+                <strong>Student Examples</strong>
+                <a href="https://docs.google.com/spreadsheets/d/185iut_rWdwPHh_xIvdQAsmqBVhZIw9swI1DuYfsb9KE/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 2 (optional)</div>
+            <p>Sample goals and guidelines from our Fall 2025 implementation, organized by student goal type.</p>
+        </div>
+        <div class="row">
+            <div class="row-head">
+                <strong>Contract Template — Step 3</strong>
+                <a href="https://docs.google.com/document/d/1TiYQ0NTanFO4uYl5yUcaCN0iqg6I83f_fgc07c7c2q0/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 5 (post-Midterm 1)</div>
+            <p>Students describe actual usage, evaluate goal alignment, and revise guidelines.</p>
+        </div>
+        <div class="row">
+            <div class="row-head">
+                <strong>Contract Template — Step 4</strong>
+                <a href="https://docs.google.com/document/d/16_2hDylo8uewejp5w14J11w9098NEH-mADrunDjmKQ0/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 11 (post-Midterm 2)</div>
+            <p>Final reflection on the semester, including what they learned about themselves as learners.</p>
+        </div>
+    </div>
 
-    <p class="materials-note">
+    <p class="note">
         Steps 1 and 2 are distributed as a copyable Google Doc. Steps 3 and 4 are distributed as text for students to paste into their existing document, so the contract accumulates as a single document across the semester.
     </p>
 </section>
@@ -89,7 +82,7 @@
     <p>
         In our Winter 2026 implementation, we added the following prompt to the top of every homework file to keep the contract visible between reflection checkpoints:
     </p>
-    <div class="code-block">
+    <div class="boxed code-block">
         <code># Did your use of GenAI on this assignment align with your goals and guidelines? (yes / mostly / partially / not really / I intentionally adjusted, and why):</code>
     </div>
     <p>
@@ -129,7 +122,7 @@
 
 <section id="citation" data-toc="How to cite">
     <h2>How to Cite</h2>
-    <div class="citation-box">
+    <div class="boxed citation-box">
         Aadarsh Padiyath, Jessica Shen, and Barbara Ericson. 2026.
         Self-Regulated Personal Contracts as a Harm Reduction Approach to Generative AI in Undergraduate Programming Education.
         In <em>Proceedings of the 31st ACM Conference on Innovation and Technology in Computer Science Education V.1 (ITiCSE 2026)</em>,
@@ -148,80 +141,17 @@
 </Tool>
 
 <style>
-    section {
-        margin-bottom: 2.5em;
-        scroll-margin-top: 1.5em;
-    }
-
-    h2 {
-        margin-top: 1.5em;
-        margin-bottom: 0.8em;
-        border-bottom: 1px solid var(--border-color);
-        padding-bottom: 0.3em;
-    }
-
-    ul {
-        line-height: 1.8;
-    }
-
-    li {
-        margin-bottom: 0.5em;
-    }
-
-
-
-
-    .materials-table {
-        width: 100%;
-        border-collapse: collapse;
-        margin: 1em 0;
-        font-size: 0.95em;
-    }
-
-    .materials-table th,
-    .materials-table td {
-        border: 1px solid var(--border-color);
-        padding: 0.6em 0.8em;
-        text-align: left;
-        vertical-align: top;
-    }
-
-    .materials-table th {
-        background-color: var(--surface);
-    }
-
-    .materials-table td:first-child {
-        white-space: nowrap;
-        color: var(--text-muted);
-        font-size: 0.9em;
-    }
-
-    .materials-note {
-        font-size: 0.9em;
-        color: var(--text-muted);
-        font-style: italic;
-        margin-top: 0.5em;
-    }
+    .row-head a { white-space: nowrap; font-size: 0.875em; }
 
     .code-block {
-        background-color: var(--surface);
-        border: 1px solid var(--border-color);
-        border-left: 4px solid var(--text-muted);
-        border-radius: var(--roundedness);
-        padding: 1em 1.2em;
-        margin: 1em 0;
-        font-family: monospace;
-        font-size: 0.9em;
+        font-family: ui-monospace, Menlo, monospace;
+        font-size: 0.85em;
         line-height: 1.5;
         overflow-x: auto;
     }
 
     .citation-box {
-        background-color: var(--surface);
-        padding: 1.5em;
-        border-radius: var(--roundedness);
-        border: 1px solid var(--border-color);
-        font-family: 'Georgia', serif;
         line-height: 1.6;
+        font-size: 0.95em;
     }
 </style>

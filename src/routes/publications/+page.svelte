@@ -81,19 +81,6 @@
 </section>
 
 <style>
-    h2 {
-        font-size: 0.82em;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--text-muted);
-        margin-top: 1.75em;
-        margin-bottom: 0.65em;
-        padding-bottom: 0.4em;
-        border-bottom: 1px solid var(--border-color);
-        scroll-margin-top: 1.5em;
-    }
-
     #in-progress {
         scroll-margin-top: 1.5em;
     }

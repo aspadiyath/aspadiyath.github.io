@@ -1,4 +1,4 @@
-import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../chunks/BSeaJ4Cw.js";import{S as Q,s as J,m as g,w as fe,t as I,a as p,b,f as u,d as A,h as be,n as h,z as ve,k as B,C as D,B as H,v as N,e as L,g as C,p as S,j as O,y as x,A as E,u as _e,o as re,l as Ce}from"../chunks/ogZQYApR.js";import{g as xe}from"../chunks/D0QH3NT1.js";import{e as le}from"../chunks/D6YF6ztN.js";import{p as Te}from"../chunks/aXzEP_xW.js";const ke=`<script>
+import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../chunks/BSeaJ4Cw.js";import{S as Q,s as J,m as g,w as fe,t as I,a as p,b,f as h,d as A,h as be,n as m,z as ve,k as B,C as H,B as D,v as N,e as L,g as C,p as S,j as O,y as x,A as E,u as _e,o as re,l as Ce}from"../chunks/ogZQYApR.js";import{g as xe}from"../chunks/D0QH3NT1.js";import{e as le}from"../chunks/D6YF6ztN.js";import{p as Te}from"../chunks/D7j70WgP.js";const ke=`<script>
     import Title from "$lib/components/Title.svelte";
     import Project from "$lib/components/Project.svelte";
     import * as projects_dict from '/src/data/projects.json';
@@ -35,8 +35,6 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
     publish work in Computing Education and Human-Computer Interaction communities.
 </p>
 
-<hr />
-
 <section id="projects">
     <h2>Research Projects</h2>
     {#each sortedProjects as project}
@@ -48,17 +46,6 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 <style>
     #projects {
         margin-top: 30px;
-    }
-
-    #projects h2 {
-        font-size: 0.78em;
-        font-weight: 600;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--text-muted);
-        margin-bottom: 1em;
-        border-bottom: none;
-        padding-bottom: 0;
     }
 </style>`,Ae=`<script>
     import Title from "$lib/components/Title.svelte";
@@ -151,19 +138,6 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 </section>
 
 <style>
-    h2 {
-        font-size: 0.82em;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--text-muted);
-        margin-top: 1.75em;
-        margin-bottom: 0.65em;
-        padding-bottom: 0.4em;
-        border-bottom: 1px solid var(--border-color);
-        scroll-margin-top: 1.5em;
-    }
-
     #in-progress {
         scroll-margin-top: 1.5em;
     }
@@ -294,7 +268,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
             <div class="subscale">
                 <div class="subscale-group">
                     <h5>Standalone Items</h5>
-                    <ol class="item-list">
+                    <ol class="items">
                         <li>Computing should inform, not replace, human decision-making.</li>
                         <li>We should prioritize computational solutions over human judgment. <span class="reverse">(R)</span></li>
                     </ol>
@@ -302,7 +276,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 
                 <div class="subscale-group">
                     <h5>Techno-Solutionism <span class="reliability">(4 items, α = .79)</span></h5>
-                    <ol class="item-list" start="3">
+                    <ol class="items" start="3">
                         <li>With enough resources, computing technologies can solve any problem. <span class="reverse">(R)</span></li>
                         <li>Datasets that are large enough can overcome any bias in collection. <span class="reverse">(R)</span></li>
                         <li>Biases in datasets can always be corrected with the right techniques. <span class="reverse">(R)</span></li>
@@ -312,7 +286,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 
                 <div class="subscale-group">
                     <h5>Valuing Marginalized Perspectives <span class="reliability">(2 items, α = .63)</span></h5>
-                    <ol class="item-list" start="7">
+                    <ol class="items" start="7">
                         <li>Considering issues of social justice should be a fundamental consideration in the design and development of any computing system.</li>
                         <li>Developing computer software for public use requires input from marginalized groups.</li>
                     </ol>
@@ -328,7 +302,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
             <div class="subscale">
                 <div class="subscale-group">
                     <h5>Valuing Ethics Training <span class="reliability">(7 items, α = .89)</span></h5>
-                    <ol class="item-list">
+                    <ol class="items">
                         <li>The social impacts of software.</li>
                         <li>The environmental impacts of software.</li>
                         <li>Legal considerations in software development.</li>
@@ -341,7 +315,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 
                 <div class="subscale-group">
                     <h5>Valuing Technical Training <span class="reliability">(comparison items)</span></h5>
-                    <ol class="item-list" start="8">
+                    <ol class="items" start="8">
                         <li>Computer architectures. <span class="comparison">(0)</span></li>
                         <li>Databases. <span class="comparison">(0)</span></li>
                         <li>Technical programming skills. <span class="comparison">(0)</span></li>
@@ -369,7 +343,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
             <div class="subscale">
                 <div class="subscale-group">
                     <h5>Personal Effectiveness <span class="reliability">(5 items, α = .89)</span></h5>
-                    <ol class="item-list">
+                    <ol class="items">
                         <li>I have a good understanding of the important ethical and social impacts to consider when developing software.</li>
                         <li>I am able to participate in discussions about ethics and social impacts of computing.</li>
                         <li>I am confident in my own ability to uphold ethical conduct in software development.</li>
@@ -380,7 +354,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 
                 <div class="subscale-group">
                     <h5>System Responsiveness <span class="reliability">(4 items, α = .84)</span></h5>
-                    <ol class="item-list" start="6">
+                    <ol class="items" start="6">
                         <li>There are processes within workplaces to handle reported ethical computing violations or concerns.</li>
                         <li>When I talk about ethical computing issues, my peers usually pay attention.</li>
                         <li>Software development professionals are allowed to have a say about ethical computing concerns at their workplaces.</li>
@@ -391,7 +365,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
         </div>
     </div>
 
-    <div class="legend">
+    <div class="boxed legend">
         <h4>Legend</h4>
         <ul>
             <li><span class="reverse">(R)</span> = Reverse-coded item (higher scores indicate less critical reflection)</li>
@@ -437,6 +411,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 
     <h3>Terminology</h3>
     <p>When reporting results, we recommend using the following terms consistently:</p>
+    <div class="table-box">
     <table class="terminology-table">
         <thead>
             <tr>
@@ -478,6 +453,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
             </tr>
         </tbody>
     </table>
+    </div>
 </section>
 
 
@@ -486,7 +462,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
     <h2>How to Cite</h2>
 
     <h3>Development Paper</h3>
-    <div class="citation-box">
+    <div class="boxed citation-box">
         Aadarsh Padiyath, Mark Guzdial, and Barbara Ericson. 2025.
         Development of the Critical Reflection and Agency in Computing Index.
         In <em>Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI '25)</em>,
@@ -495,7 +471,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
     </div>
 
     <h3>Validation Paper</h3>
-    <div class="citation-box">
+    <div class="boxed citation-box">
         Aadarsh Padiyath, Casey Fiesler, Mark Guzdial, and Barbara Ericson. 2025.
         Validation of the Critical Reflection and Agency in Computing Index: Do Computing Ethics Courses Make a Difference?
         In <em>ACM Conference on International Computing Education Research V.1 (ICER 2025 Vol. 1)</em>,
@@ -524,190 +500,178 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 </Tool>
 
 <style>
-    section {
-        margin-bottom: 2.5em;
-        scroll-margin-top: 1.5em;
-    }
-
-    h2 {
-        margin-top: 1.5em;
-        margin-bottom: 0.8em;
-        border-bottom: 1px solid var(--border-color);
-        padding-bottom: 0.3em;
-    }
-
     h3 {
-        margin-top: 1.2em;
+        margin-top: 1.4em;
         margin-bottom: 0.5em;
-        color: var(--text-color);
     }
 
     h4 {
-        margin-top: 0.8em;
-        margin-bottom: 0.3em;
+        margin-top: 0;
+        margin-bottom: 0.4em;
     }
 
-    h5 {
-        margin-top: 1em;
-        margin-bottom: 0.5em;
-        font-size: 0.95em;
-        color: var(--text-muted);
-    }
-
+    /* Framework */
     .framework-list {
         padding-left: 1.5em;
     }
 
     .framework-list li {
-        margin-bottom: 0.8em;
+        margin-bottom: 0.7em;
         line-height: 1.6;
     }
 
+    /* Full index: each question block is a grouped box with divider rows */
     .construct-section {
         margin-bottom: 2em;
     }
 
-    .construct-section > h3 {
-        background-color: var(--surface);
-        padding: 0.5em 0.8em;
-        border-radius: var(--roundedness);
-        margin-bottom: 0.5em;
-    }
-
     .question-block {
-        margin: 1.5em 0;
+        border: 1px solid var(--border-color);
+        border-radius: 0.55em;
+        background: var(--surface);
+        overflow: hidden;
+        margin: 1em 0;
     }
 
     .question-prompt {
-        background-color: var(--light-link-color);
-        padding: 1em;
-        border-radius: var(--roundedness);
-        margin-bottom: 1em;
-        font-style: italic;
-        border-left: 4px solid var(--link-color);
+        padding: 0.9em 1.1em;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border-color);
+        font-size: 0.95em;
     }
 
     .question-prompt strong {
-        font-style: normal;
-    }
-
-    .subscale {
-        background-color: var(--surface);
-        padding: 1em;
-        margin: 1em 0;
-        border-radius: var(--roundedness);
-        border-left: 4px solid var(--border-color);
+        display: block;
+        font-size: 0.78em;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        margin-bottom: 0.2em;
     }
 
     .subscale-group {
-        margin: 1em 0;
-        padding-left: 0.5em;
-    }
-
-    .subscale-group h5 {
+        padding: 0.9em 1.1em;
         border-bottom: 1px solid var(--border-color);
-        padding-bottom: 0.3em;
     }
 
-    .item-list {
-        margin: 0.5em 0;
-        padding-left: 2em;
+    .subscale-group:last-child {
+        border-bottom: none;
     }
 
-    .item-list li {
-        margin-bottom: 0.6em;
+    h5 {
+        margin: 0 0 0.4em;
+        font-size: 0.95em;
+        font-weight: 500;
+    }
+
+    .items {
+        margin: 0;
+        padding-left: 1.75em;
+    }
+
+    .items li {
+        margin-bottom: 0.4em;
         line-height: 1.5;
     }
 
+    /* Tags: same small pills used elsewhere on the site */
+    .reverse,
+    .comparison {
+        display: inline-block;
+        font-size: 0.8em;
+        font-weight: 500;
+        padding: 0 0.4em;
+        border-radius: 0.3em;
+        white-space: nowrap;
+        vertical-align: 0.05em;
+    }
+
     .reverse {
-        color: #dc3545;
-        font-weight: 600;
-        font-size: 0.85em;
+        background: var(--light-link-color);
+        color: var(--link-color);
     }
 
     .comparison {
+        background: var(--bg);
+        border: 1px solid var(--border-color);
         color: var(--text-muted);
-        font-weight: 600;
-        font-size: 0.85em;
     }
 
     .reliability {
         color: var(--text-muted);
         font-weight: normal;
-        font-size: 0.85em;
+        font-size: 0.875em;
     }
 
     .legend {
-        background-color: var(--surface);
-        padding: 1em;
-        margin-top: 2em;
-        border-radius: var(--roundedness);
-        border: 1px solid var(--border-color);
-    }
-
-    .legend h4 {
-        margin-top: 0;
-        margin-bottom: 0.5em;
+        margin-top: 1.5em;
+        font-size: 0.95em;
     }
 
     .legend ul {
         margin: 0;
-        padding-left: 1.5em;
+        padding-left: 1.25em;
     }
 
     .legend li {
-        margin-bottom: 0.3em;
+        margin-bottom: 0.25em;
+    }
+
+    /* Terminology table: grouped box with divider rows */
+    .table-box {
+        border: 1px solid var(--border-color);
+        border-radius: 0.55em;
+        background: var(--surface);
+        overflow-x: auto;
+        margin: 1em 0;
     }
 
     .terminology-table {
         width: 100%;
         border-collapse: collapse;
-        margin: 1em 0;
         font-size: 0.95em;
     }
 
     .terminology-table th,
     .terminology-table td {
-        border: 1px solid var(--border-color);
-        padding: 0.6em 0.8em;
+        padding: 0.7em 1em;
         text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .terminology-table tr:last-child td {
+        border-bottom: none;
     }
 
     .terminology-table th {
-        background-color: var(--surface);
+        font-size: 0.78em;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        background: var(--bg);
     }
 
     .terminology-table td:first-child {
         white-space: nowrap;
     }
 
-    .citation-box {
-        background-color: var(--surface);
-        padding: 1.5em;
-        margin-bottom: 1.5em;
-        border-radius: var(--roundedness);
-        border: 1px solid var(--border-color);
-        font-family: 'Georgia', serif;
-        line-height: 1.6;
-    }
-
+    /* Citations */
     #citation h3 {
         font-size: 1em;
-        margin-top: 1em;
-        margin-bottom: 0.5em;
+        font-weight: 500;
         color: var(--text-muted);
-        font-weight: 600;
+        margin-top: 1em;
+        margin-bottom: 0.4em;
     }
 
-
-
-
-    ul {
-        line-height: 1.8;
-    }
-
-    li {
-        margin-bottom: 0.5em;
+    .citation-box {
+        line-height: 1.6;
+        font-size: 0.95em;
+        margin-top: 0;
+        margin-bottom: 1.25em;
     }
 </style>
 `,Se=`<script>
@@ -749,49 +713,42 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
     <h2>Materials</h2>
     <p>The intervention consists of four reflection prompts distributed across eleven weeks:</p>
 
-    <table class="materials-table">
-        <thead>
-            <tr>
-                <th>#</th>
-                <th>Component</th>
-                <th>Timing</th>
-                <th>Description</th>
-                <th>Link</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>1</td>
-                <td>Contract Template — Steps 1 &amp; 2</td>
-                <td>Week 2</td>
-                <td>Students articulate learning goals (Step 1) and create personal GenAI usage guidelines (Step 2).</td>
-                <td><a href="https://docs.google.com/document/d/1yEyr4tNz69HRgy55hUAgE5rBMP1A2PLEC82vzGa-1zY/copy">Make a copy</a></td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Student Examples</td>
-                <td>Week 2 (optional)</td>
-                <td>Sample goals and guidelines from our Fall 2025 implementation, organized by student goal type.</td>
-                <td><a href="https://docs.google.com/spreadsheets/d/185iut_rWdwPHh_xIvdQAsmqBVhZIw9swI1DuYfsb9KE/copy">Make a copy</a></td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Contract Template — Step 3</td>
-                <td>Week 5 (post-Midterm 1)</td>
-                <td>Students describe actual usage, evaluate goal alignment, and revise guidelines.</td>
-                <td><a href="https://docs.google.com/document/d/1TiYQ0NTanFO4uYl5yUcaCN0iqg6I83f_fgc07c7c2q0/copy">Make a copy</a></td>
-            </tr>
-            <tr>
-                <td>4</td>
-                <td>Contract Template — Step 4</td>
-                <td>Week 11 (post-Midterm 2)</td>
-                <td>Final reflection on the semester, including what they learned about themselves as learners.</td>
-                <td><a href="https://docs.google.com/document/d/16_2hDylo8uewejp5w14J11w9098NEH-mADrunDjmKQ0/copy">Make a copy</a></td>
-            </tr>
-        </tbody>
-    </table>
+    <div class="item-list">
+        <div class="row">
+            <div class="row-head">
+                <strong>Contract Template — Steps 1 &amp; 2</strong>
+                <a href="https://docs.google.com/document/d/1yEyr4tNz69HRgy55hUAgE5rBMP1A2PLEC82vzGa-1zY/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 2</div>
+            <p>Students articulate learning goals (Step 1) and create personal GenAI usage guidelines (Step 2).</p>
+        </div>
+        <div class="row">
+            <div class="row-head">
+                <strong>Student Examples</strong>
+                <a href="https://docs.google.com/spreadsheets/d/185iut_rWdwPHh_xIvdQAsmqBVhZIw9swI1DuYfsb9KE/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 2 (optional)</div>
+            <p>Sample goals and guidelines from our Fall 2025 implementation, organized by student goal type.</p>
+        </div>
+        <div class="row">
+            <div class="row-head">
+                <strong>Contract Template — Step 3</strong>
+                <a href="https://docs.google.com/document/d/1TiYQ0NTanFO4uYl5yUcaCN0iqg6I83f_fgc07c7c2q0/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 5 (post-Midterm 1)</div>
+            <p>Students describe actual usage, evaluate goal alignment, and revise guidelines.</p>
+        </div>
+        <div class="row">
+            <div class="row-head">
+                <strong>Contract Template — Step 4</strong>
+                <a href="https://docs.google.com/document/d/16_2hDylo8uewejp5w14J11w9098NEH-mADrunDjmKQ0/copy">Make a copy</a>
+            </div>
+            <div class="meta">Week 11 (post-Midterm 2)</div>
+            <p>Final reflection on the semester, including what they learned about themselves as learners.</p>
+        </div>
+    </div>
 
-    <p class="materials-note">
+    <p class="note">
         Steps 1 and 2 are distributed as a copyable Google Doc. Steps 3 and 4 are distributed as text for students to paste into their existing document, so the contract accumulates as a single document across the semester.
     </p>
 </section>
@@ -801,7 +758,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
     <p>
         In our Winter 2026 implementation, we added the following prompt to the top of every homework file to keep the contract visible between reflection checkpoints:
     </p>
-    <div class="code-block">
+    <div class="boxed code-block">
         <code># Did your use of GenAI on this assignment align with your goals and guidelines? (yes / mostly / partially / not really / I intentionally adjusted, and why):</code>
     </div>
     <p>
@@ -841,7 +798,7 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 
 <section id="citation" data-toc="How to cite">
     <h2>How to Cite</h2>
-    <div class="citation-box">
+    <div class="boxed citation-box">
         Aadarsh Padiyath, Jessica Shen, and Barbara Ericson. 2026.
         Self-Regulated Personal Contracts as a Harm Reduction Approach to Generative AI in Undergraduate Programming Education.
         In <em>Proceedings of the 31st ACM Conference on Innovation and Technology in Computer Science Education V.1 (ITiCSE 2026)</em>,
@@ -860,81 +817,18 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
 </Tool>
 
 <style>
-    section {
-        margin-bottom: 2.5em;
-        scroll-margin-top: 1.5em;
-    }
-
-    h2 {
-        margin-top: 1.5em;
-        margin-bottom: 0.8em;
-        border-bottom: 1px solid var(--border-color);
-        padding-bottom: 0.3em;
-    }
-
-    ul {
-        line-height: 1.8;
-    }
-
-    li {
-        margin-bottom: 0.5em;
-    }
-
-
-
-
-    .materials-table {
-        width: 100%;
-        border-collapse: collapse;
-        margin: 1em 0;
-        font-size: 0.95em;
-    }
-
-    .materials-table th,
-    .materials-table td {
-        border: 1px solid var(--border-color);
-        padding: 0.6em 0.8em;
-        text-align: left;
-        vertical-align: top;
-    }
-
-    .materials-table th {
-        background-color: var(--surface);
-    }
-
-    .materials-table td:first-child {
-        white-space: nowrap;
-        color: var(--text-muted);
-        font-size: 0.9em;
-    }
-
-    .materials-note {
-        font-size: 0.9em;
-        color: var(--text-muted);
-        font-style: italic;
-        margin-top: 0.5em;
-    }
+    .row-head a { white-space: nowrap; font-size: 0.875em; }
 
     .code-block {
-        background-color: var(--surface);
-        border: 1px solid var(--border-color);
-        border-left: 4px solid var(--text-muted);
-        border-radius: var(--roundedness);
-        padding: 1em 1.2em;
-        margin: 1em 0;
-        font-family: monospace;
-        font-size: 0.9em;
+        font-family: ui-monospace, Menlo, monospace;
+        font-size: 0.85em;
         line-height: 1.5;
         overflow-x: auto;
     }
 
     .citation-box {
-        background-color: var(--surface);
-        padding: 1.5em;
-        border-radius: var(--roundedness);
-        border: 1px solid var(--border-color);
-        font-family: 'Georgia', serif;
         line-height: 1.6;
+        font-size: 0.95em;
     }
 </style>
 `,je=`<script>
@@ -974,5 +868,5 @@ import{s as U,o as te,e as ye,p as we,f as me,w as ue,k as he,l as ge}from"../ch
         margin-bottom: 0;
     }
 </style>
-`,Re=!0,Ee=Object.assign({"./+page.svelte":ke,"./funding/+page.svelte":Ae,"./publications/+page.svelte":$e,"./tools/+page.svelte":Ie,"./tools/critcon-index/+page.svelte":Pe,"./tools/genai-contract/+page.svelte":Se,"./writing/+page.svelte":je});function ze(a){return a.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/\s+/g," ").trim()}function Me(a){var t,n;const e=[];for(const[,i,o]of a.matchAll(/<section\b([^>]*)>(?=([\s\S]{0,400}))/g)){const d=i.match(/\bdata-toc(?:="([^"]*)")?/),r=(t=i.match(/\bid="([^"]+)"/))==null?void 0:t[1];if(!d||!r)continue;const s=(n=o.match(/^\s*<h2[^>]*>([\s\S]*?)<\/h2>/))==null?void 0:n[1],l=d[1]||s&&ze(s)||r;e.push({id:r,label:l})}return e}const We=Object.fromEntries(Object.entries(Ee).map(([a,e])=>[a.slice(1).replace(/\/\+page\.svelte$/,"")||"/",Me(e)]));function qe({route:a}){const e=We[a.id];return e!=null&&e.length?{toc:e}:{}}const sn=Object.freeze(Object.defineProperty({__proto__:null,load:qe,prerender:Re},Symbol.toStringTag,{value:"Module"})),De=""+new URL("../../../images/headshot.png",import.meta.url).href;function He(a){let e,t=a[0]+"️",n;return{c(){e=h("span"),n=ve(t),this.h()},l(i){e=u(i,"SPAN",{class:!0});var o=A(e);n=be(o,t),o.forEach(g),this.h()},h(){b(e,"class","emoji svelte-yotxxe")},m(i,o){I(i,e,o),p(e,n)},p(i,[o]){o&1&&t!==(t=i[0]+"️")&&fe(n,t)},i:te,o:te,d(i){i&&g(e)}}}function Ge(a,e,t){let{symbol:n}=e;return a.$$set=i=>{"symbol"in i&&t(0,n=i.symbol)},[n]}class ne extends Q{constructor(e){super(),J(this,e,Ge,He,U,{symbol:0})}}function Ye(a){let e,t,n,i,o,d="⋅",r,s,l,c,f,j="⋅",W,P,v,T;return n=new ne({props:{symbol:"📧"}}),l=new ne({props:{symbol:"📝"}}),v=new ne({props:{symbol:"🎓"}}),{c(){e=h("span"),t=h("a"),O(n.$$.fragment),i=x(),o=h("span"),o.textContent=d,r=x(),s=h("a"),O(l.$$.fragment),c=x(),f=h("span"),f.textContent=j,W=x(),P=h("a"),O(v.$$.fragment),this.h()},l(w){e=u(w,"SPAN",{});var k=A(e);t=u(k,"A",{href:!0});var $=A(t);L(n.$$.fragment,$),i=C($),$.forEach(g),o=u(k,"SPAN",{class:!0,"data-svelte-h":!0}),S(o)!=="svelte-xpe6g1"&&(o.textContent=d),r=C(k),s=u(k,"A",{href:!0});var Y=A(s);L(l.$$.fragment,Y),c=C(Y),Y.forEach(g),f=u(k,"SPAN",{class:!0,"data-svelte-h":!0}),S(f)!=="svelte-xpe6g1"&&(f.textContent=j),W=C(k),P=u(k,"A",{href:!0});var F=A(P);L(v.$$.fragment,F),F.forEach(g),k.forEach(g),this.h()},h(){b(t,"href","mailto:aadarsh@umich.edu"),b(o,"class","dot svelte-t37j83"),b(s,"href","https://ideallab.substack.com/"),b(f,"class","dot svelte-t37j83"),b(P,"href","https://scholar.google.com/citations?user=uZf5ZssAAAAJ&hl=en")},m(w,k){I(w,e,k),p(e,t),N(n,t,null),p(t,i),p(e,o),p(e,r),p(e,s),N(l,s,null),p(s,c),p(e,f),p(e,W),p(e,P),N(v,P,null),T=!0},p:te,i(w){T||(H(n.$$.fragment,w),H(l.$$.fragment,w),H(v.$$.fragment,w),T=!0)},o(w){D(n.$$.fragment,w),D(l.$$.fragment,w),D(v.$$.fragment,w),T=!1},d(w){w&&g(e),B(n),B(l),B(v)}}}class Fe extends Q{constructor(e){super(),J(this,e,null,Ye,U,{})}}const{window:Ve}=xe;function ce(a,e,t){const n=a.slice();return n[4]=e[t],n}function de(a){let e,t,n="On this page",i,o,d=le(a[0]),r=[];for(let s=0;s<d.length;s+=1)r[s]=pe(ce(a,d,s));return{c(){e=h("aside"),t=h("div"),t.textContent=n,i=x(),o=h("ul");for(let s=0;s<r.length;s+=1)r[s].c();this.h()},l(s){e=u(s,"ASIDE",{class:!0,"aria-label":!0});var l=A(e);t=u(l,"DIV",{class:!0,"data-svelte-h":!0}),S(t)!=="svelte-ukqs7g"&&(t.textContent=n),i=C(l),o=u(l,"UL",{class:!0});var c=A(o);for(let f=0;f<r.length;f+=1)r[f].l(c);c.forEach(g),l.forEach(g),this.h()},h(){b(t,"class","toc-label svelte-t3qmn6"),b(o,"class","svelte-t3qmn6"),b(e,"class","toc svelte-t3qmn6"),b(e,"aria-label","On this page")},m(s,l){I(s,e,l),p(e,t),p(e,i),p(e,o);for(let c=0;c<r.length;c+=1)r[c]&&r[c].m(o,null)},p(s,l){if(l&5){d=le(s[0]);let c;for(c=0;c<d.length;c+=1){const f=ce(s,d,c);r[c]?r[c].p(f,l):(r[c]=pe(f),r[c].c(),r[c].m(o,null))}for(;c<r.length;c+=1)r[c].d(1);r.length=d.length}},d(s){s&&g(e),Ce(r,s)}}}function pe(a){let e,t,n=a[4].label+"",i,o;return{c(){e=h("li"),t=h("a"),i=ve(n),this.h()},l(d){e=u(d,"LI",{});var r=A(e);t=u(r,"A",{href:!0,class:!0});var s=A(t);i=be(s,n),s.forEach(g),r.forEach(g),this.h()},h(){b(t,"href",o="#"+a[4].id),b(t,"class","svelte-t3qmn6"),E(t,"current",a[2]===a[4].id)},m(d,r){I(d,e,r),p(e,t),p(t,i)},p(d,r){r&1&&n!==(n=d[4].label+"")&&fe(i,n),r&1&&o!==(o="#"+d[4].id)&&b(t,"href",o),r&5&&E(t,"current",d[2]===d[4].id)},d(d){d&&g(e)}}}function Be(a){let e,t,n=`<img src="${De}" alt="Headshot of Aadarsh Padiyath" class="svelte-t3qmn6"/>`,i,o,d="Aadarsh Padiyath",r,s,l=`<a href="https://www.mypronouns.org/he-him">he/him/his</a><br/>
-        Postdoctoral Research Fellow<br/> <a href="https://si.umich.edu">The School of Information</a><br/> <a href="https://umich.edu">University of Michigan, Ann Arbor</a>`,c,f,j,W,P,v,T,w="Research",k,$,Y="Publications",F,z,ie="Tools",K,M,oe="Writing",X,G,se="CV",Z,V,q,ee,ae;f=new Fe({});let _=a[0].length&&de(a);return{c(){e=h("section"),t=h("a"),t.innerHTML=n,i=x(),o=h("h1"),o.textContent=d,r=x(),s=h("div"),s.innerHTML=l,c=x(),O(f.$$.fragment),j=x(),W=h("hr"),P=x(),v=h("nav"),T=h("a"),T.textContent=w,k=x(),$=h("a"),$.textContent=Y,F=x(),z=h("a"),z.textContent=ie,K=x(),M=h("a"),M.textContent=oe,X=x(),G=h("a"),G.textContent=se,Z=x(),_&&_.c(),V=re(),this.h()},l(m){e=u(m,"SECTION",{});var y=A(e);t=u(y,"A",{href:!0,"data-svelte-h":!0}),S(t)!=="svelte-vdjnzp"&&(t.innerHTML=n),i=C(y),o=u(y,"H1",{"data-svelte-h":!0}),S(o)!=="svelte-ct3nog"&&(o.textContent=d),r=C(y),s=u(y,"DIV",{class:!0,"data-svelte-h":!0}),S(s)!=="svelte-vwa9pc"&&(s.innerHTML=l),c=C(y),L(f.$$.fragment,y),y.forEach(g),j=C(m),W=u(m,"HR",{}),P=C(m),v=u(m,"NAV",{class:!0});var R=A(v);T=u(R,"A",{href:!0,"data-svelte-h":!0}),S(T)!=="svelte-azgu3j"&&(T.textContent=w),k=C(R),$=u(R,"A",{href:!0,"data-svelte-h":!0}),S($)!=="svelte-g93esk"&&($.textContent=Y),F=C(R),z=u(R,"A",{href:!0,"data-svelte-h":!0}),S(z)!=="svelte-154xgx8"&&(z.textContent=ie),K=C(R),M=u(R,"A",{href:!0,"data-svelte-h":!0}),S(M)!=="svelte-16bk96z"&&(M.textContent=oe),X=C(R),G=u(R,"A",{href:!0,"data-svelte-h":!0}),S(G)!=="svelte-1u3lpur"&&(G.textContent=se),R.forEach(g),Z=C(m),_&&_.l(m),V=re(),this.h()},h(){b(t,"href","/"),b(s,"class","metadata svelte-t3qmn6"),b(T,"href","/"),E(T,"active",a[1].url.pathname==="/"),b($,"href","/publications"),E($,"active",a[1].url.pathname.startsWith("/publications")),b(z,"href","/tools"),E(z,"active",a[1].url.pathname.startsWith("/tools")),b(M,"href","/writing"),E(M,"active",a[1].url.pathname.startsWith("/writing")),b(G,"href","/Aadarsh_Padiyath_CV.pdf"),b(v,"class","svelte-t3qmn6")},m(m,y){I(m,e,y),p(e,t),p(e,i),p(e,o),p(e,r),p(e,s),p(e,c),N(f,e,null),I(m,j,y),I(m,W,y),I(m,P,y),I(m,v,y),p(v,T),p(v,k),p(v,$),p(v,F),p(v,z),p(v,K),p(v,M),p(v,X),p(v,G),I(m,Z,y),_&&_.m(m,y),I(m,V,y),q=!0,ee||(ae=_e(Ve,"scroll",a[3]),ee=!0)},p(m,[y]){(!q||y&2)&&E(T,"active",m[1].url.pathname==="/"),(!q||y&2)&&E($,"active",m[1].url.pathname.startsWith("/publications")),(!q||y&2)&&E(z,"active",m[1].url.pathname.startsWith("/tools")),(!q||y&2)&&E(M,"active",m[1].url.pathname.startsWith("/writing")),m[0].length?_?_.p(m,y):(_=de(m),_.c(),_.m(V.parentNode,V)):_&&(_.d(1),_=null)},i(m){q||(H(f.$$.fragment,m),q=!0)},o(m){D(f.$$.fragment,m),q=!1},d(m){m&&(g(e),g(j),g(W),g(P),g(v),g(Z),g(V)),B(f),_&&_.d(m),ee=!1,ae()}}}function Ne(a,e,t){let n,i;ye(a,Te,r=>t(1,i=r));let o=null;function d(){var s;let r=((s=n[0])==null?void 0:s.id)??null;for(const l of n){const c=document.getElementById(l.id);c&&c.getBoundingClientRect().top<=140&&(r=l.id)}t(2,o=r)}return we(d),a.$$.update=()=>{var r;a.$$.dirty&2&&t(0,n=((r=i.data)==null?void 0:r.toc)??[]),a.$$.dirty&1&&typeof window<"u"&&n&&setTimeout(d,0)},[n,i,o,d]}class Le extends Q{constructor(e){super(),J(this,e,Ne,Be,U,{})}}function Oe(a){let e,t,n,i,o,d;n=new Le({});const r=a[1].default,s=me(r,a,a[0],null);return{c(){e=h("div"),t=h("div"),O(n.$$.fragment),i=x(),o=h("div"),s&&s.c(),this.h()},l(l){e=u(l,"DIV",{class:!0});var c=A(e);t=u(c,"DIV",{class:!0});var f=A(t);L(n.$$.fragment,f),f.forEach(g),i=C(c),o=u(c,"DIV",{class:!0});var j=A(o);s&&s.l(j),j.forEach(g),c.forEach(g),this.h()},h(){b(t,"class","header svelte-16n07kj"),b(o,"class","content svelte-16n07kj"),b(e,"class","page svelte-16n07kj")},m(l,c){I(l,e,c),p(e,t),N(n,t,null),p(e,i),p(e,o),s&&s.m(o,null),d=!0},p(l,[c]){s&&s.p&&(!d||c&1)&&ue(s,r,l,l[0],d?ge(r,l[0],c,null):he(l[0]),null)},i(l){d||(H(n.$$.fragment,l),H(s,l),d=!0)},o(l){D(n.$$.fragment,l),D(s,l),d=!1},d(l){l&&g(e),B(n),s&&s.d(l)}}}function Ue(a,e,t){let{$$slots:n={},$$scope:i}=e;return a.$$set=o=>{"$$scope"in o&&t(0,i=o.$$scope)},[i,n]}class Qe extends Q{constructor(e){super(),J(this,e,Ue,Oe,U,{})}}function Je(a){let e;const t=a[0].default,n=me(t,a,a[1],null);return{c(){n&&n.c()},l(i){n&&n.l(i)},m(i,o){n&&n.m(i,o),e=!0},p(i,o){n&&n.p&&(!e||o&2)&&ue(n,t,i,i[1],e?ge(t,i[1],o,null):he(i[1]),null)},i(i){e||(H(n,i),e=!0)},o(i){D(n,i),e=!1},d(i){n&&n.d(i)}}}function Ze(a){let e,t;return e=new Qe({props:{$$slots:{default:[Je]},$$scope:{ctx:a}}}),{c(){O(e.$$.fragment)},l(n){L(e.$$.fragment,n)},m(n,i){N(e,n,i),t=!0},p(n,[i]){const o={};i&2&&(o.$$scope={dirty:i,ctx:n}),e.$set(o)},i(n){t||(H(e.$$.fragment,n),t=!0)},o(n){D(e.$$.fragment,n),t=!1},d(n){B(e,n)}}}function Ke(a,e,t){let{$$slots:n={},$$scope:i}=e;return a.$$set=o=>{"$$scope"in o&&t(1,i=o.$$scope)},[n,i]}class an extends Q{constructor(e){super(),J(this,e,Ke,Ze,U,{})}}export{an as component,sn as universal};
+`,Re=!0,Ee=Object.assign({"./+page.svelte":ke,"./funding/+page.svelte":Ae,"./publications/+page.svelte":$e,"./tools/+page.svelte":Ie,"./tools/critcon-index/+page.svelte":Pe,"./tools/genai-contract/+page.svelte":Se,"./writing/+page.svelte":je});function ze(a){return a.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/\s+/g," ").trim()}function Me(a){var t,n;const e=[];for(const[,i,s]of a.matchAll(/<section\b([^>]*)>(?=([\s\S]{0,400}))/g)){const d=i.match(/\bdata-toc(?:="([^"]*)")?/),r=(t=i.match(/\bid="([^"]+)"/))==null?void 0:t[1];if(!d||!r)continue;const o=(n=s.match(/^\s*<h2[^>]*>([\s\S]*?)<\/h2>/))==null?void 0:n[1],l=d[1]||o&&ze(o)||r;e.push({id:r,label:l})}return e}const We=Object.fromEntries(Object.entries(Ee).map(([a,e])=>[a.slice(1).replace(/\/\+page\.svelte$/,"")||"/",Me(e)]));function qe({route:a}){const e=We[a.id];return e!=null&&e.length?{toc:e}:{}}const on=Object.freeze(Object.defineProperty({__proto__:null,load:qe,prerender:Re},Symbol.toStringTag,{value:"Module"})),He=""+new URL("../../../images/headshot.png",import.meta.url).href;function De(a){let e,t=a[0]+"️",n;return{c(){e=m("span"),n=ve(t),this.h()},l(i){e=h(i,"SPAN",{class:!0});var s=A(e);n=be(s,t),s.forEach(g),this.h()},h(){b(e,"class","emoji svelte-yotxxe")},m(i,s){I(i,e,s),p(e,n)},p(i,[s]){s&1&&t!==(t=i[0]+"️")&&fe(n,t)},i:te,o:te,d(i){i&&g(e)}}}function Ge(a,e,t){let{symbol:n}=e;return a.$$set=i=>{"symbol"in i&&t(0,n=i.symbol)},[n]}class ne extends Q{constructor(e){super(),J(this,e,Ge,De,U,{symbol:0})}}function Ye(a){let e,t,n,i,s,d="⋅",r,o,l,c,f,j="⋅",W,P,v,T;return n=new ne({props:{symbol:"📧"}}),l=new ne({props:{symbol:"📝"}}),v=new ne({props:{symbol:"🎓"}}),{c(){e=m("span"),t=m("a"),O(n.$$.fragment),i=x(),s=m("span"),s.textContent=d,r=x(),o=m("a"),O(l.$$.fragment),c=x(),f=m("span"),f.textContent=j,W=x(),P=m("a"),O(v.$$.fragment),this.h()},l(w){e=h(w,"SPAN",{});var k=A(e);t=h(k,"A",{href:!0});var $=A(t);L(n.$$.fragment,$),i=C($),$.forEach(g),s=h(k,"SPAN",{class:!0,"data-svelte-h":!0}),S(s)!=="svelte-xpe6g1"&&(s.textContent=d),r=C(k),o=h(k,"A",{href:!0});var Y=A(o);L(l.$$.fragment,Y),c=C(Y),Y.forEach(g),f=h(k,"SPAN",{class:!0,"data-svelte-h":!0}),S(f)!=="svelte-xpe6g1"&&(f.textContent=j),W=C(k),P=h(k,"A",{href:!0});var F=A(P);L(v.$$.fragment,F),F.forEach(g),k.forEach(g),this.h()},h(){b(t,"href","mailto:aadarsh@umich.edu"),b(s,"class","dot svelte-t37j83"),b(o,"href","https://ideallab.substack.com/"),b(f,"class","dot svelte-t37j83"),b(P,"href","https://scholar.google.com/citations?user=uZf5ZssAAAAJ&hl=en")},m(w,k){I(w,e,k),p(e,t),N(n,t,null),p(t,i),p(e,s),p(e,r),p(e,o),N(l,o,null),p(o,c),p(e,f),p(e,W),p(e,P),N(v,P,null),T=!0},p:te,i(w){T||(D(n.$$.fragment,w),D(l.$$.fragment,w),D(v.$$.fragment,w),T=!0)},o(w){H(n.$$.fragment,w),H(l.$$.fragment,w),H(v.$$.fragment,w),T=!1},d(w){w&&g(e),B(n),B(l),B(v)}}}class Fe extends Q{constructor(e){super(),J(this,e,null,Ye,U,{})}}const{window:Ve}=xe;function ce(a,e,t){const n=a.slice();return n[4]=e[t],n}function de(a){let e,t,n="On this page",i,s,d=le(a[0]),r=[];for(let o=0;o<d.length;o+=1)r[o]=pe(ce(a,d,o));return{c(){e=m("aside"),t=m("div"),t.textContent=n,i=x(),s=m("ul");for(let o=0;o<r.length;o+=1)r[o].c();this.h()},l(o){e=h(o,"ASIDE",{class:!0,"aria-label":!0});var l=A(e);t=h(l,"DIV",{class:!0,"data-svelte-h":!0}),S(t)!=="svelte-ukqs7g"&&(t.textContent=n),i=C(l),s=h(l,"UL",{class:!0});var c=A(s);for(let f=0;f<r.length;f+=1)r[f].l(c);c.forEach(g),l.forEach(g),this.h()},h(){b(t,"class","toc-label svelte-t3qmn6"),b(s,"class","svelte-t3qmn6"),b(e,"class","toc svelte-t3qmn6"),b(e,"aria-label","On this page")},m(o,l){I(o,e,l),p(e,t),p(e,i),p(e,s);for(let c=0;c<r.length;c+=1)r[c]&&r[c].m(s,null)},p(o,l){if(l&5){d=le(o[0]);let c;for(c=0;c<d.length;c+=1){const f=ce(o,d,c);r[c]?r[c].p(f,l):(r[c]=pe(f),r[c].c(),r[c].m(s,null))}for(;c<r.length;c+=1)r[c].d(1);r.length=d.length}},d(o){o&&g(e),Ce(r,o)}}}function pe(a){let e,t,n=a[4].label+"",i,s;return{c(){e=m("li"),t=m("a"),i=ve(n),this.h()},l(d){e=h(d,"LI",{});var r=A(e);t=h(r,"A",{href:!0,class:!0});var o=A(t);i=be(o,n),o.forEach(g),r.forEach(g),this.h()},h(){b(t,"href",s="#"+a[4].id),b(t,"class","svelte-t3qmn6"),E(t,"current",a[2]===a[4].id)},m(d,r){I(d,e,r),p(e,t),p(t,i)},p(d,r){r&1&&n!==(n=d[4].label+"")&&fe(i,n),r&1&&s!==(s="#"+d[4].id)&&b(t,"href",s),r&5&&E(t,"current",d[2]===d[4].id)},d(d){d&&g(e)}}}function Be(a){let e,t,n=`<img src="${He}" alt="Headshot of Aadarsh Padiyath" class="svelte-t3qmn6"/>`,i,s,d="Aadarsh Padiyath",r,o,l=`<a href="https://www.mypronouns.org/he-him">he/him/his</a><br/>
+        Postdoctoral Research Fellow<br/> <a href="https://si.umich.edu">The School of Information</a><br/> <a href="https://umich.edu">University of Michigan, Ann Arbor</a>`,c,f,j,W,P,v,T,w="Research",k,$,Y="Publications",F,z,ie="Tools",K,M,se="Writing",X,G,oe="CV",Z,V,q,ee,ae;f=new Fe({});let _=a[0].length&&de(a);return{c(){e=m("section"),t=m("a"),t.innerHTML=n,i=x(),s=m("h1"),s.textContent=d,r=x(),o=m("div"),o.innerHTML=l,c=x(),O(f.$$.fragment),j=x(),W=m("hr"),P=x(),v=m("nav"),T=m("a"),T.textContent=w,k=x(),$=m("a"),$.textContent=Y,F=x(),z=m("a"),z.textContent=ie,K=x(),M=m("a"),M.textContent=se,X=x(),G=m("a"),G.textContent=oe,Z=x(),_&&_.c(),V=re(),this.h()},l(u){e=h(u,"SECTION",{});var y=A(e);t=h(y,"A",{href:!0,"data-svelte-h":!0}),S(t)!=="svelte-vdjnzp"&&(t.innerHTML=n),i=C(y),s=h(y,"H1",{"data-svelte-h":!0}),S(s)!=="svelte-ct3nog"&&(s.textContent=d),r=C(y),o=h(y,"DIV",{class:!0,"data-svelte-h":!0}),S(o)!=="svelte-vwa9pc"&&(o.innerHTML=l),c=C(y),L(f.$$.fragment,y),y.forEach(g),j=C(u),W=h(u,"HR",{}),P=C(u),v=h(u,"NAV",{class:!0});var R=A(v);T=h(R,"A",{href:!0,"data-svelte-h":!0}),S(T)!=="svelte-azgu3j"&&(T.textContent=w),k=C(R),$=h(R,"A",{href:!0,"data-svelte-h":!0}),S($)!=="svelte-g93esk"&&($.textContent=Y),F=C(R),z=h(R,"A",{href:!0,"data-svelte-h":!0}),S(z)!=="svelte-154xgx8"&&(z.textContent=ie),K=C(R),M=h(R,"A",{href:!0,"data-svelte-h":!0}),S(M)!=="svelte-16bk96z"&&(M.textContent=se),X=C(R),G=h(R,"A",{href:!0,"data-svelte-h":!0}),S(G)!=="svelte-1u3lpur"&&(G.textContent=oe),R.forEach(g),Z=C(u),_&&_.l(u),V=re(),this.h()},h(){b(t,"href","/"),b(o,"class","metadata svelte-t3qmn6"),b(T,"href","/"),E(T,"active",a[1].url.pathname==="/"),b($,"href","/publications"),E($,"active",a[1].url.pathname.startsWith("/publications")),b(z,"href","/tools"),E(z,"active",a[1].url.pathname.startsWith("/tools")),b(M,"href","/writing"),E(M,"active",a[1].url.pathname.startsWith("/writing")),b(G,"href","/Aadarsh_Padiyath_CV.pdf"),b(v,"class","svelte-t3qmn6")},m(u,y){I(u,e,y),p(e,t),p(e,i),p(e,s),p(e,r),p(e,o),p(e,c),N(f,e,null),I(u,j,y),I(u,W,y),I(u,P,y),I(u,v,y),p(v,T),p(v,k),p(v,$),p(v,F),p(v,z),p(v,K),p(v,M),p(v,X),p(v,G),I(u,Z,y),_&&_.m(u,y),I(u,V,y),q=!0,ee||(ae=_e(Ve,"scroll",a[3]),ee=!0)},p(u,[y]){(!q||y&2)&&E(T,"active",u[1].url.pathname==="/"),(!q||y&2)&&E($,"active",u[1].url.pathname.startsWith("/publications")),(!q||y&2)&&E(z,"active",u[1].url.pathname.startsWith("/tools")),(!q||y&2)&&E(M,"active",u[1].url.pathname.startsWith("/writing")),u[0].length?_?_.p(u,y):(_=de(u),_.c(),_.m(V.parentNode,V)):_&&(_.d(1),_=null)},i(u){q||(D(f.$$.fragment,u),q=!0)},o(u){H(f.$$.fragment,u),q=!1},d(u){u&&(g(e),g(j),g(W),g(P),g(v),g(Z),g(V)),B(f),_&&_.d(u),ee=!1,ae()}}}function Ne(a,e,t){let n,i;ye(a,Te,r=>t(1,i=r));let s=null;function d(){var o;let r=((o=n[0])==null?void 0:o.id)??null;for(const l of n){const c=document.getElementById(l.id);c&&c.getBoundingClientRect().top<=140&&(r=l.id)}t(2,s=r)}return we(d),a.$$.update=()=>{var r;a.$$.dirty&2&&t(0,n=((r=i.data)==null?void 0:r.toc)??[]),a.$$.dirty&1&&typeof window<"u"&&n&&setTimeout(d,0)},[n,i,s,d]}class Le extends Q{constructor(e){super(),J(this,e,Ne,Be,U,{})}}function Oe(a){let e,t,n,i,s,d;n=new Le({});const r=a[1].default,o=ue(r,a,a[0],null);return{c(){e=m("div"),t=m("div"),O(n.$$.fragment),i=x(),s=m("div"),o&&o.c(),this.h()},l(l){e=h(l,"DIV",{class:!0});var c=A(e);t=h(c,"DIV",{class:!0});var f=A(t);L(n.$$.fragment,f),f.forEach(g),i=C(c),s=h(c,"DIV",{class:!0});var j=A(s);o&&o.l(j),j.forEach(g),c.forEach(g),this.h()},h(){b(t,"class","header svelte-16n07kj"),b(s,"class","content svelte-16n07kj"),b(e,"class","page svelte-16n07kj")},m(l,c){I(l,e,c),p(e,t),N(n,t,null),p(e,i),p(e,s),o&&o.m(s,null),d=!0},p(l,[c]){o&&o.p&&(!d||c&1)&&he(o,r,l,l[0],d?ge(r,l[0],c,null):me(l[0]),null)},i(l){d||(D(n.$$.fragment,l),D(o,l),d=!0)},o(l){H(n.$$.fragment,l),H(o,l),d=!1},d(l){l&&g(e),B(n),o&&o.d(l)}}}function Ue(a,e,t){let{$$slots:n={},$$scope:i}=e;return a.$$set=s=>{"$$scope"in s&&t(0,i=s.$$scope)},[i,n]}class Qe extends Q{constructor(e){super(),J(this,e,Ue,Oe,U,{})}}function Je(a){let e;const t=a[0].default,n=ue(t,a,a[1],null);return{c(){n&&n.c()},l(i){n&&n.l(i)},m(i,s){n&&n.m(i,s),e=!0},p(i,s){n&&n.p&&(!e||s&2)&&he(n,t,i,i[1],e?ge(t,i[1],s,null):me(i[1]),null)},i(i){e||(D(n,i),e=!0)},o(i){H(n,i),e=!1},d(i){n&&n.d(i)}}}function Ze(a){let e,t;return e=new Qe({props:{$$slots:{default:[Je]},$$scope:{ctx:a}}}),{c(){O(e.$$.fragment)},l(n){L(e.$$.fragment,n)},m(n,i){N(e,n,i),t=!0},p(n,[i]){const s={};i&2&&(s.$$scope={dirty:i,ctx:n}),e.$set(s)},i(n){t||(D(e.$$.fragment,n),t=!0)},o(n){H(e.$$.fragment,n),t=!1},d(n){B(e,n)}}}function Ke(a,e,t){let{$$slots:n={},$$scope:i}=e;return a.$$set=s=>{"$$scope"in s&&t(1,i=s.$$scope)},[n,i]}class an extends Q{constructor(e){super(),J(this,e,Ke,Ze,U,{})}}export{an as component,on as universal};

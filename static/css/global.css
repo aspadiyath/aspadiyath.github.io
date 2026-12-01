@@ -57,12 +57,20 @@ h1 {
     letter-spacing: -0.3px;
 }
 
+/* Section labels: small uppercase eyebrow, used on every page */
 h2 {
     font-family: var(--header-font);
-    font-weight: 500;
-    font-size: 1.2em;
+    font-size: 0.82em;
+    font-weight: 600;
     line-height: var(--header-line-height);
-    letter-spacing: -0.2px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 1.75em;
+    margin-bottom: 0.65em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid var(--border-color);
+    scroll-margin-top: 1.5em;
 }
 
 h3 {
@@ -104,4 +112,101 @@ hr {
     overflow: hidden;
     background: var(--surface);
     margin-bottom: 0.75em;
+}
+
+/* ---- Shared building blocks ---- */
+
+/* Rows inside an .item-list container */
+.row {
+    padding: 0.9em 1.1em;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.row:last-child { border-bottom: none; }
+.row p { margin: 0.25em 0 0; }
+
+.row-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1em;
+}
+
+.meta {
+    color: var(--text-muted);
+    font-size: 0.875em;
+    margin-top: 0.2em;
+}
+
+/* A single rounded gray box (citations, code, legends) */
+.boxed {
+    border: 1px solid var(--border-color);
+    border-radius: 0.55em;
+    background: var(--surface);
+    padding: 0.9em 1.1em;
+    margin: 1em 0;
+}
+
+/* Small tags: gray by default, light blue with .accent (like award badges) */
+.pill {
+    display: inline-block;
+    font-size: 0.85em;
+    padding: 0.1em 0.5em;
+    border-radius: 0.3em;
+    background: var(--bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.pill.accent {
+    background: var(--light-link-color);
+    border-color: transparent;
+    color: var(--link-color);
+    font-weight: 500;
+}
+
+.note {
+    font-size: 0.875em;
+    color: var(--text-muted);
+    margin-top: 0.5em;
+}
+
+/* Buttons (use on <button> or <a>) */
+.button {
+    font: inherit;
+    font-size: 0.85em;
+    display: inline-block;
+    padding: 0.25em 0.7em;
+    border: 1px solid var(--border-color);
+    border-radius: var(--roundedness);
+    background: var(--bg);
+    color: var(--text-color);
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.button:hover {
+    background: var(--surface);
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+.button.accent {
+    background: var(--light-link-color);
+    border-color: transparent;
+    color: var(--link-color);
+    font-weight: 500;
+    font-size: 0.95em;
+    padding: 0.4em 0.9em;
+}
+
+.button.accent:hover {
+    border-color: var(--link-color);
+    background: var(--light-link-color);
+}
+
+@media only screen and (max-width: 600px) {
+    .row-head { flex-direction: column; gap: 0.2em; }
 }
