@@ -24,8 +24,6 @@
         <p class="tool-description">{tool.description}</p>
     {/if}
 
-    <hr />
-
     <div class="tool-body">
         <slot></slot>
     </div>

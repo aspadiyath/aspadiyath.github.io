@@ -1,4 +1,4 @@
-import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../chunks/BSeaJ4Cw.js";import{S as Q,s as J,m as g,w as fe,t as I,a as p,b,f as h,d as A,h as be,n as m,z as ve,k as B,C as H,B as D,v as N,e as L,g as C,p as S,j as O,y as x,A as E,u as _e,o as re,l as Ce}from"../chunks/ogZQYApR.js";import{g as xe}from"../chunks/D0QH3NT1.js";import{e as le}from"../chunks/D6YF6ztN.js";import{p as Te}from"../chunks/D7j70WgP.js";const ke=`<script>
+import{s as O,o as te,e as ye,p as we,f as ue,w as me,k as he,l as ge}from"../chunks/BSeaJ4Cw.js";import{S as Q,s as J,m as g,w as fe,t as I,a as p,b,f as m,d as k,h as be,n as h,z as ve,k as L,C as H,B as D,v as B,e as N,g as C,p as S,j as U,y as x,A as R,u as _e,o as re,l as Ce}from"../chunks/ogZQYApR.js";import{g as xe}from"../chunks/D0QH3NT1.js";import{e as le}from"../chunks/D6YF6ztN.js";import{p as Ae}from"../chunks/DGKLc0dQ.js";const Te=`<script>
     import Title from "$lib/components/Title.svelte";
     import Project from "$lib/components/Project.svelte";
     import * as projects_dict from '/src/data/projects.json';
@@ -47,7 +47,7 @@ import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../ch
     #projects {
         margin-top: 30px;
     }
-</style>`,Ae=`<script>
+</style>`,ke=`<script>
     import Title from "$lib/components/Title.svelte";
 <\/script>
 
@@ -678,6 +678,22 @@ import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../ch
     import Title from "$lib/components/Title.svelte";
     import Tool from "$lib/components/Tool.svelte";
     import RelatedPapers from "$lib/components/RelatedPapers.svelte";
+    import data from '/src/data/genai-contract.json';
+
+    const EMAIL = 'aadarsh@umich.edu';
+    const adoptMail = \`mailto:\${EMAIL}?subject=\${encodeURIComponent('Using the GenAI Contract')}&body=\${encodeURIComponent(\`Hi Aadarsh,
+
+I'm using (or planning to use) the GenAI Contract.
+
+Name:
+Institution:
+Course (name/number):
+Term(s):
+Link to my adapted version, and what I changed (optional):
+
+List my course publicly on the contract page? (yes / no)
+Add me to the GenAI Contract users mailing list? (yes / no)
+\`)}\`;
 <\/script>
 
 <Title text="GenAI Contract" />
@@ -697,21 +713,16 @@ import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../ch
     <p>
         The contract is <strong>non-binding and graded for completion only</strong>. The goal is intentionality, not policing behavior. In our implementation with N=217 students, 58% reported the intervention changed how they thought about GenAI use.
     </p>
+    <p>
+        It draws on self-regulated learning, harm reduction, and implementation intentions; the <a href="#related-paper">paper</a> explains how.
+    </p>
 </section>
 
-<section id="theory" data-toc="Theory">
-    <h2>Theoretical Grounding</h2>
-    <p>The intervention draws from three frameworks:</p>
-    <ul>
-        <li><strong>Self-Regulated Learning (SRL)</strong> — Zimmerman's forethought–performance–self-reflection cycle structures the three reflection checkpoints across the semester.</li>
-        <li><strong>Harm Reduction Philosophy</strong> — Acknowledges that students will use GenAI regardless of rules, and focuses on supporting better decision-making rather than enforcement.</li>
-        <li><strong>Implementation Intentions</strong> — The "if-then" guideline format translates students' goals into concrete, situationally-anchored action plans.</li>
-    </ul>
-</section>
-
-<section id="materials" data-toc>
-    <h2>Materials</h2>
-    <p>The intervention consists of four reflection prompts distributed across eleven weeks:</p>
+<section id="usage" data-toc="How to use it">
+    <h2>How to Use It</h2>
+    <p>
+        The intervention is four reflection prompts across eleven weeks. It sits on top of your course's existing structure, so no assignments need redesigning, and it isn't tied to specific content, so it works in any programming course regardless of language, level, or student population.
+    </p>
 
     <div class="item-list">
         <div class="row">
@@ -751,49 +762,45 @@ import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../ch
     <p class="note">
         Steps 1 and 2 are distributed as a copyable Google Doc. Steps 3 and 4 are distributed as text for students to paste into their existing document, so the contract accumulates as a single document across the semester.
     </p>
-</section>
 
-<section id="homework-header" data-toc="Homework header">
-    <h2>Homework Header Integration</h2>
-    <p>
-        In our Winter 2026 implementation, we added the following prompt to the top of every homework file to keep the contract visible between reflection checkpoints:
-    </p>
-    <div class="boxed code-block">
-        <code># Did your use of GenAI on this assignment align with your goals and guidelines? (yes / mostly / partially / not really / I intentionally adjusted, and why):</code>
-    </div>
-    <p>
-        This was introduced based on Fall 2025 student feedback that the contract was "out of sight, out of mind" between checkpoints.
-    </p>
-</section>
-
-<section id="grading" data-toc>
-    <h2>Grading</h2>
-    <p>
-        Each reflection was worth a small number of completion points (approximately 1.5% of the final grade total). We graded for <strong>completion, never for content</strong>. Students should feel free to write honestly without fear of judgment.
-    </p>
-</section>
-
-<section id="context" data-toc="Course context">
-    <h2>Course Context</h2>
-    <p>
-        This intervention was implemented in an intermediate Python programming course ("Data-Oriented Programming") at the University of Michigan. The course enrolled N=217 students across approximately 60% Information Science majors, 10% Computer Science majors, and 30% from other programs.
-    </p>
-    <p>
-        The intervention sits <strong>on top of the course's existing structure</strong> — it does not require redesigning assignments. GenAI use was permitted; students were asked to cite what they used and how it helped. Two proctored midterm exams assessed programming skills without GenAI access, creating a natural tension the contract helps students navigate.
-    </p>
-</section>
-
-<section id="adaptation" data-toc="Adapting it">
-    <h2>Adapting This Intervention</h2>
-    <p>
-        This intervention is student-centered and not tied to specific course content, making it adaptable to any programming course regardless of language, level, or student population. Key adaptation considerations:
-    </p>
+    <h3>Adapting it to your course</h3>
     <ul>
-        <li>Align reflection checkpoint timing with your assessments (e.g., exams, major projects)</li>
-        <li>Adjust the grading weight to incentivize participation without creating undue pressure</li>
-        <li>Consider adding the homework header or other lightweight reminders between checkpoints to address the "out of sight, out of mind" problem</li>
-        <li>Stress to students that non-use is a valid outcome -- the contract is not a requirement to use GenAI</li>
+        <li><strong>Time the checkpoints to your assessments.</strong> We placed Steps 3 and 4 right after each midterm; exams or major projects work too.</li>
+        <li><strong>Grade for completion, never for content.</strong> We made each reflection worth a few completion points (about 1.5% of the final grade in total), enough to get participation without creating pressure, so students write honestly.</li>
+        <li>
+            <strong>Keep it visible between checkpoints.</strong> After Fall 2025 students said the contract was "out of sight, out of mind," we added this line to the top of every homework file:
+            <div class="boxed code-block">
+                <code># Did your use of GenAI on this assignment align with your goals and guidelines? (yes / mostly / partially / not really / I intentionally adjusted, and why):</code>
+            </div>
+        </li>
+        <li><strong>Make clear that non-use is a valid outcome.</strong> The contract is not a requirement to use GenAI.</li>
     </ul>
+</section>
+
+<section id="community" data-toc="Who uses it">
+    <h2>Who Uses It</h2>
+    <p>
+        Are you using the contract, or thinking about it? Let me know. With your permission I'll list your course here and add you to a low-traffic mailing list of instructors using the contract, where we share what's working and what we've changed.
+    </p>
+    <p>
+        <a class="button accent" href={adoptMail}>I'm using the GenAI Contract</a>
+    </p>
+    <p class="note">This opens a pre-filled email to {EMAIL}.</p>
+
+    <div class="item-list">
+        {#each data.adopters as a}
+            <div class="row">
+                <div class="row-head">
+                    <span><strong>{a.institution}</strong>{#if a.original} <span class="pill accent">original</span>{/if}</span>
+                    <span class="meta">{a.terms}</span>
+                </div>
+                <div class="meta">
+                    {a.course}{#if a.link} · <a href={a.link}>their version</a>{/if}
+                </div>
+                {#if a.changes}<p>{a.changes}</p>{/if}
+            </div>
+        {/each}
+    </div>
 </section>
 
 <section id="citation" data-toc="How to cite">
@@ -804,14 +811,6 @@ import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../ch
         In <em>Proceedings of the 31st ACM Conference on Innovation and Technology in Computer Science Education V.1 (ITiCSE 2026)</em>,
         July 13–15, 2026, Madrid, Spain. ACM, New York, NY, USA, 7 pages.
     </div>
-</section>
-
-<section id="contact" data-toc="Questions">
-    <h2>Questions or Feedback?</h2>
-    <p>
-        If you're using this intervention in your course or have questions about implementation,
-        please reach out to <a href="mailto:aadarsh@umich.edu">aadarsh@umich.edu</a>.
-    </p>
 </section>
 
 </Tool>
@@ -868,5 +867,5 @@ import{s as U,o as te,e as ye,p as we,f as ue,w as he,k as me,l as ge}from"../ch
         margin-bottom: 0;
     }
 </style>
-`,Re=!0,Ee=Object.assign({"./+page.svelte":ke,"./funding/+page.svelte":Ae,"./publications/+page.svelte":$e,"./tools/+page.svelte":Ie,"./tools/critcon-index/+page.svelte":Pe,"./tools/genai-contract/+page.svelte":Se,"./writing/+page.svelte":je});function ze(a){return a.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/\s+/g," ").trim()}function Me(a){var t,n;const e=[];for(const[,i,s]of a.matchAll(/<section\b([^>]*)>(?=([\s\S]{0,400}))/g)){const d=i.match(/\bdata-toc(?:="([^"]*)")?/),r=(t=i.match(/\bid="([^"]+)"/))==null?void 0:t[1];if(!d||!r)continue;const o=(n=s.match(/^\s*<h2[^>]*>([\s\S]*?)<\/h2>/))==null?void 0:n[1],l=d[1]||o&&ze(o)||r;e.push({id:r,label:l})}return e}const We=Object.fromEntries(Object.entries(Ee).map(([a,e])=>[a.slice(1).replace(/\/\+page\.svelte$/,"")||"/",Me(e)]));function qe({route:a}){const e=We[a.id];return e!=null&&e.length?{toc:e}:{}}const on=Object.freeze(Object.defineProperty({__proto__:null,load:qe,prerender:Re},Symbol.toStringTag,{value:"Module"})),He=""+new URL("../../../images/headshot.png",import.meta.url).href;function De(a){let e,t=a[0]+"️",n;return{c(){e=m("span"),n=ve(t),this.h()},l(i){e=h(i,"SPAN",{class:!0});var s=A(e);n=be(s,t),s.forEach(g),this.h()},h(){b(e,"class","emoji svelte-yotxxe")},m(i,s){I(i,e,s),p(e,n)},p(i,[s]){s&1&&t!==(t=i[0]+"️")&&fe(n,t)},i:te,o:te,d(i){i&&g(e)}}}function Ge(a,e,t){let{symbol:n}=e;return a.$$set=i=>{"symbol"in i&&t(0,n=i.symbol)},[n]}class ne extends Q{constructor(e){super(),J(this,e,Ge,De,U,{symbol:0})}}function Ye(a){let e,t,n,i,s,d="⋅",r,o,l,c,f,j="⋅",W,P,v,T;return n=new ne({props:{symbol:"📧"}}),l=new ne({props:{symbol:"📝"}}),v=new ne({props:{symbol:"🎓"}}),{c(){e=m("span"),t=m("a"),O(n.$$.fragment),i=x(),s=m("span"),s.textContent=d,r=x(),o=m("a"),O(l.$$.fragment),c=x(),f=m("span"),f.textContent=j,W=x(),P=m("a"),O(v.$$.fragment),this.h()},l(w){e=h(w,"SPAN",{});var k=A(e);t=h(k,"A",{href:!0});var $=A(t);L(n.$$.fragment,$),i=C($),$.forEach(g),s=h(k,"SPAN",{class:!0,"data-svelte-h":!0}),S(s)!=="svelte-xpe6g1"&&(s.textContent=d),r=C(k),o=h(k,"A",{href:!0});var Y=A(o);L(l.$$.fragment,Y),c=C(Y),Y.forEach(g),f=h(k,"SPAN",{class:!0,"data-svelte-h":!0}),S(f)!=="svelte-xpe6g1"&&(f.textContent=j),W=C(k),P=h(k,"A",{href:!0});var F=A(P);L(v.$$.fragment,F),F.forEach(g),k.forEach(g),this.h()},h(){b(t,"href","mailto:aadarsh@umich.edu"),b(s,"class","dot svelte-t37j83"),b(o,"href","https://ideallab.substack.com/"),b(f,"class","dot svelte-t37j83"),b(P,"href","https://scholar.google.com/citations?user=uZf5ZssAAAAJ&hl=en")},m(w,k){I(w,e,k),p(e,t),N(n,t,null),p(t,i),p(e,s),p(e,r),p(e,o),N(l,o,null),p(o,c),p(e,f),p(e,W),p(e,P),N(v,P,null),T=!0},p:te,i(w){T||(D(n.$$.fragment,w),D(l.$$.fragment,w),D(v.$$.fragment,w),T=!0)},o(w){H(n.$$.fragment,w),H(l.$$.fragment,w),H(v.$$.fragment,w),T=!1},d(w){w&&g(e),B(n),B(l),B(v)}}}class Fe extends Q{constructor(e){super(),J(this,e,null,Ye,U,{})}}const{window:Ve}=xe;function ce(a,e,t){const n=a.slice();return n[4]=e[t],n}function de(a){let e,t,n="On this page",i,s,d=le(a[0]),r=[];for(let o=0;o<d.length;o+=1)r[o]=pe(ce(a,d,o));return{c(){e=m("aside"),t=m("div"),t.textContent=n,i=x(),s=m("ul");for(let o=0;o<r.length;o+=1)r[o].c();this.h()},l(o){e=h(o,"ASIDE",{class:!0,"aria-label":!0});var l=A(e);t=h(l,"DIV",{class:!0,"data-svelte-h":!0}),S(t)!=="svelte-ukqs7g"&&(t.textContent=n),i=C(l),s=h(l,"UL",{class:!0});var c=A(s);for(let f=0;f<r.length;f+=1)r[f].l(c);c.forEach(g),l.forEach(g),this.h()},h(){b(t,"class","toc-label svelte-t3qmn6"),b(s,"class","svelte-t3qmn6"),b(e,"class","toc svelte-t3qmn6"),b(e,"aria-label","On this page")},m(o,l){I(o,e,l),p(e,t),p(e,i),p(e,s);for(let c=0;c<r.length;c+=1)r[c]&&r[c].m(s,null)},p(o,l){if(l&5){d=le(o[0]);let c;for(c=0;c<d.length;c+=1){const f=ce(o,d,c);r[c]?r[c].p(f,l):(r[c]=pe(f),r[c].c(),r[c].m(s,null))}for(;c<r.length;c+=1)r[c].d(1);r.length=d.length}},d(o){o&&g(e),Ce(r,o)}}}function pe(a){let e,t,n=a[4].label+"",i,s;return{c(){e=m("li"),t=m("a"),i=ve(n),this.h()},l(d){e=h(d,"LI",{});var r=A(e);t=h(r,"A",{href:!0,class:!0});var o=A(t);i=be(o,n),o.forEach(g),r.forEach(g),this.h()},h(){b(t,"href",s="#"+a[4].id),b(t,"class","svelte-t3qmn6"),E(t,"current",a[2]===a[4].id)},m(d,r){I(d,e,r),p(e,t),p(t,i)},p(d,r){r&1&&n!==(n=d[4].label+"")&&fe(i,n),r&1&&s!==(s="#"+d[4].id)&&b(t,"href",s),r&5&&E(t,"current",d[2]===d[4].id)},d(d){d&&g(e)}}}function Be(a){let e,t,n=`<img src="${He}" alt="Headshot of Aadarsh Padiyath" class="svelte-t3qmn6"/>`,i,s,d="Aadarsh Padiyath",r,o,l=`<a href="https://www.mypronouns.org/he-him">he/him/his</a><br/>
-        Postdoctoral Research Fellow<br/> <a href="https://si.umich.edu">The School of Information</a><br/> <a href="https://umich.edu">University of Michigan, Ann Arbor</a>`,c,f,j,W,P,v,T,w="Research",k,$,Y="Publications",F,z,ie="Tools",K,M,se="Writing",X,G,oe="CV",Z,V,q,ee,ae;f=new Fe({});let _=a[0].length&&de(a);return{c(){e=m("section"),t=m("a"),t.innerHTML=n,i=x(),s=m("h1"),s.textContent=d,r=x(),o=m("div"),o.innerHTML=l,c=x(),O(f.$$.fragment),j=x(),W=m("hr"),P=x(),v=m("nav"),T=m("a"),T.textContent=w,k=x(),$=m("a"),$.textContent=Y,F=x(),z=m("a"),z.textContent=ie,K=x(),M=m("a"),M.textContent=se,X=x(),G=m("a"),G.textContent=oe,Z=x(),_&&_.c(),V=re(),this.h()},l(u){e=h(u,"SECTION",{});var y=A(e);t=h(y,"A",{href:!0,"data-svelte-h":!0}),S(t)!=="svelte-vdjnzp"&&(t.innerHTML=n),i=C(y),s=h(y,"H1",{"data-svelte-h":!0}),S(s)!=="svelte-ct3nog"&&(s.textContent=d),r=C(y),o=h(y,"DIV",{class:!0,"data-svelte-h":!0}),S(o)!=="svelte-vwa9pc"&&(o.innerHTML=l),c=C(y),L(f.$$.fragment,y),y.forEach(g),j=C(u),W=h(u,"HR",{}),P=C(u),v=h(u,"NAV",{class:!0});var R=A(v);T=h(R,"A",{href:!0,"data-svelte-h":!0}),S(T)!=="svelte-azgu3j"&&(T.textContent=w),k=C(R),$=h(R,"A",{href:!0,"data-svelte-h":!0}),S($)!=="svelte-g93esk"&&($.textContent=Y),F=C(R),z=h(R,"A",{href:!0,"data-svelte-h":!0}),S(z)!=="svelte-154xgx8"&&(z.textContent=ie),K=C(R),M=h(R,"A",{href:!0,"data-svelte-h":!0}),S(M)!=="svelte-16bk96z"&&(M.textContent=se),X=C(R),G=h(R,"A",{href:!0,"data-svelte-h":!0}),S(G)!=="svelte-1u3lpur"&&(G.textContent=oe),R.forEach(g),Z=C(u),_&&_.l(u),V=re(),this.h()},h(){b(t,"href","/"),b(o,"class","metadata svelte-t3qmn6"),b(T,"href","/"),E(T,"active",a[1].url.pathname==="/"),b($,"href","/publications"),E($,"active",a[1].url.pathname.startsWith("/publications")),b(z,"href","/tools"),E(z,"active",a[1].url.pathname.startsWith("/tools")),b(M,"href","/writing"),E(M,"active",a[1].url.pathname.startsWith("/writing")),b(G,"href","/Aadarsh_Padiyath_CV.pdf"),b(v,"class","svelte-t3qmn6")},m(u,y){I(u,e,y),p(e,t),p(e,i),p(e,s),p(e,r),p(e,o),p(e,c),N(f,e,null),I(u,j,y),I(u,W,y),I(u,P,y),I(u,v,y),p(v,T),p(v,k),p(v,$),p(v,F),p(v,z),p(v,K),p(v,M),p(v,X),p(v,G),I(u,Z,y),_&&_.m(u,y),I(u,V,y),q=!0,ee||(ae=_e(Ve,"scroll",a[3]),ee=!0)},p(u,[y]){(!q||y&2)&&E(T,"active",u[1].url.pathname==="/"),(!q||y&2)&&E($,"active",u[1].url.pathname.startsWith("/publications")),(!q||y&2)&&E(z,"active",u[1].url.pathname.startsWith("/tools")),(!q||y&2)&&E(M,"active",u[1].url.pathname.startsWith("/writing")),u[0].length?_?_.p(u,y):(_=de(u),_.c(),_.m(V.parentNode,V)):_&&(_.d(1),_=null)},i(u){q||(D(f.$$.fragment,u),q=!0)},o(u){H(f.$$.fragment,u),q=!1},d(u){u&&(g(e),g(j),g(W),g(P),g(v),g(Z),g(V)),B(f),_&&_.d(u),ee=!1,ae()}}}function Ne(a,e,t){let n,i;ye(a,Te,r=>t(1,i=r));let s=null;function d(){var o;let r=((o=n[0])==null?void 0:o.id)??null;for(const l of n){const c=document.getElementById(l.id);c&&c.getBoundingClientRect().top<=140&&(r=l.id)}t(2,s=r)}return we(d),a.$$.update=()=>{var r;a.$$.dirty&2&&t(0,n=((r=i.data)==null?void 0:r.toc)??[]),a.$$.dirty&1&&typeof window<"u"&&n&&setTimeout(d,0)},[n,i,s,d]}class Le extends Q{constructor(e){super(),J(this,e,Ne,Be,U,{})}}function Oe(a){let e,t,n,i,s,d;n=new Le({});const r=a[1].default,o=ue(r,a,a[0],null);return{c(){e=m("div"),t=m("div"),O(n.$$.fragment),i=x(),s=m("div"),o&&o.c(),this.h()},l(l){e=h(l,"DIV",{class:!0});var c=A(e);t=h(c,"DIV",{class:!0});var f=A(t);L(n.$$.fragment,f),f.forEach(g),i=C(c),s=h(c,"DIV",{class:!0});var j=A(s);o&&o.l(j),j.forEach(g),c.forEach(g),this.h()},h(){b(t,"class","header svelte-16n07kj"),b(s,"class","content svelte-16n07kj"),b(e,"class","page svelte-16n07kj")},m(l,c){I(l,e,c),p(e,t),N(n,t,null),p(e,i),p(e,s),o&&o.m(s,null),d=!0},p(l,[c]){o&&o.p&&(!d||c&1)&&he(o,r,l,l[0],d?ge(r,l[0],c,null):me(l[0]),null)},i(l){d||(D(n.$$.fragment,l),D(o,l),d=!0)},o(l){H(n.$$.fragment,l),H(o,l),d=!1},d(l){l&&g(e),B(n),o&&o.d(l)}}}function Ue(a,e,t){let{$$slots:n={},$$scope:i}=e;return a.$$set=s=>{"$$scope"in s&&t(0,i=s.$$scope)},[i,n]}class Qe extends Q{constructor(e){super(),J(this,e,Ue,Oe,U,{})}}function Je(a){let e;const t=a[0].default,n=ue(t,a,a[1],null);return{c(){n&&n.c()},l(i){n&&n.l(i)},m(i,s){n&&n.m(i,s),e=!0},p(i,s){n&&n.p&&(!e||s&2)&&he(n,t,i,i[1],e?ge(t,i[1],s,null):me(i[1]),null)},i(i){e||(D(n,i),e=!0)},o(i){H(n,i),e=!1},d(i){n&&n.d(i)}}}function Ze(a){let e,t;return e=new Qe({props:{$$slots:{default:[Je]},$$scope:{ctx:a}}}),{c(){O(e.$$.fragment)},l(n){L(e.$$.fragment,n)},m(n,i){N(e,n,i),t=!0},p(n,[i]){const s={};i&2&&(s.$$scope={dirty:i,ctx:n}),e.$set(s)},i(n){t||(D(e.$$.fragment,n),t=!0)},o(n){H(e.$$.fragment,n),t=!1},d(n){B(e,n)}}}function Ke(a,e,t){let{$$slots:n={},$$scope:i}=e;return a.$$set=s=>{"$$scope"in s&&t(1,i=s.$$scope)},[n,i]}class an extends Q{constructor(e){super(),J(this,e,Ke,Ze,U,{})}}export{an as component,on as universal};
+`,Ee=!0,Re=Object.assign({"./+page.svelte":Te,"./funding/+page.svelte":ke,"./publications/+page.svelte":$e,"./tools/+page.svelte":Ie,"./tools/critcon-index/+page.svelte":Pe,"./tools/genai-contract/+page.svelte":Se,"./writing/+page.svelte":je});function ze(a){return a.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/\s+/g," ").trim()}function Me(a){var t,n;const e=[];for(const[,s,i]of a.matchAll(/<section\b([^>]*)>(?=([\s\S]{0,400}))/g)){const d=s.match(/\bdata-toc(?:="([^"]*)")?/),r=(t=s.match(/\bid="([^"]+)"/))==null?void 0:t[1];if(!d||!r)continue;const o=(n=i.match(/^\s*<h2[^>]*>([\s\S]*?)<\/h2>/))==null?void 0:n[1],l=d[1]||o&&ze(o)||r;e.push({id:r,label:l})}return e}const We=Object.fromEntries(Object.entries(Re).map(([a,e])=>[a.slice(1).replace(/\/\+page\.svelte$/,"")||"/",Me(e)]));function qe({route:a}){const e=We[a.id];return e!=null&&e.length?{toc:e}:{}}const on=Object.freeze(Object.defineProperty({__proto__:null,load:qe,prerender:Ee},Symbol.toStringTag,{value:"Module"})),He=""+new URL("../../../images/headshot.png",import.meta.url).href;function De(a){let e,t=a[0]+"️",n;return{c(){e=h("span"),n=ve(t),this.h()},l(s){e=m(s,"SPAN",{class:!0});var i=k(e);n=be(i,t),i.forEach(g),this.h()},h(){b(e,"class","emoji svelte-yotxxe")},m(s,i){I(s,e,i),p(e,n)},p(s,[i]){i&1&&t!==(t=s[0]+"️")&&fe(n,t)},i:te,o:te,d(s){s&&g(e)}}}function Ge(a,e,t){let{symbol:n}=e;return a.$$set=s=>{"symbol"in s&&t(0,n=s.symbol)},[n]}class ne extends Q{constructor(e){super(),J(this,e,Ge,De,O,{symbol:0})}}function Ye(a){let e,t,n,s,i,d="⋅",r,o,l,c,f,j="⋅",W,P,v,A;return n=new ne({props:{symbol:"📧"}}),l=new ne({props:{symbol:"📝"}}),v=new ne({props:{symbol:"🎓"}}),{c(){e=h("span"),t=h("a"),U(n.$$.fragment),s=x(),i=h("span"),i.textContent=d,r=x(),o=h("a"),U(l.$$.fragment),c=x(),f=h("span"),f.textContent=j,W=x(),P=h("a"),U(v.$$.fragment),this.h()},l(w){e=m(w,"SPAN",{});var T=k(e);t=m(T,"A",{href:!0});var $=k(t);N(n.$$.fragment,$),s=C($),$.forEach(g),i=m(T,"SPAN",{class:!0,"data-svelte-h":!0}),S(i)!=="svelte-xpe6g1"&&(i.textContent=d),r=C(T),o=m(T,"A",{href:!0});var Y=k(o);N(l.$$.fragment,Y),c=C(Y),Y.forEach(g),f=m(T,"SPAN",{class:!0,"data-svelte-h":!0}),S(f)!=="svelte-xpe6g1"&&(f.textContent=j),W=C(T),P=m(T,"A",{href:!0});var F=k(P);N(v.$$.fragment,F),F.forEach(g),T.forEach(g),this.h()},h(){b(t,"href","mailto:aadarsh@umich.edu"),b(i,"class","dot svelte-t37j83"),b(o,"href","https://ideallab.substack.com/"),b(f,"class","dot svelte-t37j83"),b(P,"href","https://scholar.google.com/citations?user=uZf5ZssAAAAJ&hl=en")},m(w,T){I(w,e,T),p(e,t),B(n,t,null),p(t,s),p(e,i),p(e,r),p(e,o),B(l,o,null),p(o,c),p(e,f),p(e,W),p(e,P),B(v,P,null),A=!0},p:te,i(w){A||(D(n.$$.fragment,w),D(l.$$.fragment,w),D(v.$$.fragment,w),A=!0)},o(w){H(n.$$.fragment,w),H(l.$$.fragment,w),H(v.$$.fragment,w),A=!1},d(w){w&&g(e),L(n),L(l),L(v)}}}class Fe extends Q{constructor(e){super(),J(this,e,null,Ye,O,{})}}const{window:Ve}=xe;function ce(a,e,t){const n=a.slice();return n[4]=e[t],n}function de(a){let e,t,n="On this page",s,i,d=le(a[0]),r=[];for(let o=0;o<d.length;o+=1)r[o]=pe(ce(a,d,o));return{c(){e=h("aside"),t=h("div"),t.textContent=n,s=x(),i=h("ul");for(let o=0;o<r.length;o+=1)r[o].c();this.h()},l(o){e=m(o,"ASIDE",{class:!0,"aria-label":!0});var l=k(e);t=m(l,"DIV",{class:!0,"data-svelte-h":!0}),S(t)!=="svelte-ukqs7g"&&(t.textContent=n),s=C(l),i=m(l,"UL",{class:!0});var c=k(i);for(let f=0;f<r.length;f+=1)r[f].l(c);c.forEach(g),l.forEach(g),this.h()},h(){b(t,"class","toc-label svelte-t3qmn6"),b(i,"class","svelte-t3qmn6"),b(e,"class","toc svelte-t3qmn6"),b(e,"aria-label","On this page")},m(o,l){I(o,e,l),p(e,t),p(e,s),p(e,i);for(let c=0;c<r.length;c+=1)r[c]&&r[c].m(i,null)},p(o,l){if(l&5){d=le(o[0]);let c;for(c=0;c<d.length;c+=1){const f=ce(o,d,c);r[c]?r[c].p(f,l):(r[c]=pe(f),r[c].c(),r[c].m(i,null))}for(;c<r.length;c+=1)r[c].d(1);r.length=d.length}},d(o){o&&g(e),Ce(r,o)}}}function pe(a){let e,t,n=a[4].label+"",s,i;return{c(){e=h("li"),t=h("a"),s=ve(n),this.h()},l(d){e=m(d,"LI",{});var r=k(e);t=m(r,"A",{href:!0,class:!0});var o=k(t);s=be(o,n),o.forEach(g),r.forEach(g),this.h()},h(){b(t,"href",i="#"+a[4].id),b(t,"class","svelte-t3qmn6"),R(t,"current",a[2]===a[4].id)},m(d,r){I(d,e,r),p(e,t),p(t,s)},p(d,r){r&1&&n!==(n=d[4].label+"")&&fe(s,n),r&1&&i!==(i="#"+d[4].id)&&b(t,"href",i),r&5&&R(t,"current",d[2]===d[4].id)},d(d){d&&g(e)}}}function Le(a){let e,t,n=`<img src="${He}" alt="Headshot of Aadarsh Padiyath" class="svelte-t3qmn6"/>`,s,i,d="Aadarsh Padiyath",r,o,l=`<a href="https://www.mypronouns.org/he-him">he/him/his</a><br/>
+        Postdoctoral Research Fellow<br/> <a href="https://si.umich.edu">The School of Information</a><br/> <a href="https://umich.edu">University of Michigan, Ann Arbor</a>`,c,f,j,W,P,v,A,w="Research",T,$,Y="Publications",F,z,se="Tools",K,M,ie="Writing",X,G,oe="CV",Z,V,q,ee,ae;f=new Fe({});let _=a[0].length&&de(a);return{c(){e=h("section"),t=h("a"),t.innerHTML=n,s=x(),i=h("h1"),i.textContent=d,r=x(),o=h("div"),o.innerHTML=l,c=x(),U(f.$$.fragment),j=x(),W=h("hr"),P=x(),v=h("nav"),A=h("a"),A.textContent=w,T=x(),$=h("a"),$.textContent=Y,F=x(),z=h("a"),z.textContent=se,K=x(),M=h("a"),M.textContent=ie,X=x(),G=h("a"),G.textContent=oe,Z=x(),_&&_.c(),V=re(),this.h()},l(u){e=m(u,"SECTION",{});var y=k(e);t=m(y,"A",{href:!0,"data-svelte-h":!0}),S(t)!=="svelte-vdjnzp"&&(t.innerHTML=n),s=C(y),i=m(y,"H1",{"data-svelte-h":!0}),S(i)!=="svelte-ct3nog"&&(i.textContent=d),r=C(y),o=m(y,"DIV",{class:!0,"data-svelte-h":!0}),S(o)!=="svelte-vwa9pc"&&(o.innerHTML=l),c=C(y),N(f.$$.fragment,y),y.forEach(g),j=C(u),W=m(u,"HR",{}),P=C(u),v=m(u,"NAV",{class:!0});var E=k(v);A=m(E,"A",{href:!0,"data-svelte-h":!0}),S(A)!=="svelte-azgu3j"&&(A.textContent=w),T=C(E),$=m(E,"A",{href:!0,"data-svelte-h":!0}),S($)!=="svelte-g93esk"&&($.textContent=Y),F=C(E),z=m(E,"A",{href:!0,"data-svelte-h":!0}),S(z)!=="svelte-154xgx8"&&(z.textContent=se),K=C(E),M=m(E,"A",{href:!0,"data-svelte-h":!0}),S(M)!=="svelte-16bk96z"&&(M.textContent=ie),X=C(E),G=m(E,"A",{href:!0,"data-svelte-h":!0}),S(G)!=="svelte-1u3lpur"&&(G.textContent=oe),E.forEach(g),Z=C(u),_&&_.l(u),V=re(),this.h()},h(){b(t,"href","/"),b(o,"class","metadata svelte-t3qmn6"),b(A,"href","/"),R(A,"active",a[1].url.pathname==="/"),b($,"href","/publications"),R($,"active",a[1].url.pathname.startsWith("/publications")),b(z,"href","/tools"),R(z,"active",a[1].url.pathname.startsWith("/tools")),b(M,"href","/writing"),R(M,"active",a[1].url.pathname.startsWith("/writing")),b(G,"href","/Aadarsh_Padiyath_CV.pdf"),b(v,"class","svelte-t3qmn6")},m(u,y){I(u,e,y),p(e,t),p(e,s),p(e,i),p(e,r),p(e,o),p(e,c),B(f,e,null),I(u,j,y),I(u,W,y),I(u,P,y),I(u,v,y),p(v,A),p(v,T),p(v,$),p(v,F),p(v,z),p(v,K),p(v,M),p(v,X),p(v,G),I(u,Z,y),_&&_.m(u,y),I(u,V,y),q=!0,ee||(ae=_e(Ve,"scroll",a[3]),ee=!0)},p(u,[y]){(!q||y&2)&&R(A,"active",u[1].url.pathname==="/"),(!q||y&2)&&R($,"active",u[1].url.pathname.startsWith("/publications")),(!q||y&2)&&R(z,"active",u[1].url.pathname.startsWith("/tools")),(!q||y&2)&&R(M,"active",u[1].url.pathname.startsWith("/writing")),u[0].length?_?_.p(u,y):(_=de(u),_.c(),_.m(V.parentNode,V)):_&&(_.d(1),_=null)},i(u){q||(D(f.$$.fragment,u),q=!0)},o(u){H(f.$$.fragment,u),q=!1},d(u){u&&(g(e),g(j),g(W),g(P),g(v),g(Z),g(V)),L(f),_&&_.d(u),ee=!1,ae()}}}function Be(a,e,t){let n,s;ye(a,Ae,r=>t(1,s=r));let i=null;function d(){var o;let r=((o=n[0])==null?void 0:o.id)??null;for(const l of n){const c=document.getElementById(l.id);c&&c.getBoundingClientRect().top<=140&&(r=l.id)}t(2,i=r)}return we(d),a.$$.update=()=>{var r;a.$$.dirty&2&&t(0,n=((r=s.data)==null?void 0:r.toc)??[]),a.$$.dirty&1&&typeof window<"u"&&n&&setTimeout(d,0)},[n,s,i,d]}class Ne extends Q{constructor(e){super(),J(this,e,Be,Le,O,{})}}function Ue(a){let e,t,n,s,i,d;n=new Ne({});const r=a[1].default,o=ue(r,a,a[0],null);return{c(){e=h("div"),t=h("div"),U(n.$$.fragment),s=x(),i=h("div"),o&&o.c(),this.h()},l(l){e=m(l,"DIV",{class:!0});var c=k(e);t=m(c,"DIV",{class:!0});var f=k(t);N(n.$$.fragment,f),f.forEach(g),s=C(c),i=m(c,"DIV",{class:!0});var j=k(i);o&&o.l(j),j.forEach(g),c.forEach(g),this.h()},h(){b(t,"class","header svelte-16n07kj"),b(i,"class","content svelte-16n07kj"),b(e,"class","page svelte-16n07kj")},m(l,c){I(l,e,c),p(e,t),B(n,t,null),p(e,s),p(e,i),o&&o.m(i,null),d=!0},p(l,[c]){o&&o.p&&(!d||c&1)&&me(o,r,l,l[0],d?ge(r,l[0],c,null):he(l[0]),null)},i(l){d||(D(n.$$.fragment,l),D(o,l),d=!0)},o(l){H(n.$$.fragment,l),H(o,l),d=!1},d(l){l&&g(e),L(n),o&&o.d(l)}}}function Oe(a,e,t){let{$$slots:n={},$$scope:s}=e;return a.$$set=i=>{"$$scope"in i&&t(0,s=i.$$scope)},[s,n]}class Qe extends Q{constructor(e){super(),J(this,e,Oe,Ue,O,{})}}function Je(a){let e;const t=a[0].default,n=ue(t,a,a[1],null);return{c(){n&&n.c()},l(s){n&&n.l(s)},m(s,i){n&&n.m(s,i),e=!0},p(s,i){n&&n.p&&(!e||i&2)&&me(n,t,s,s[1],e?ge(t,s[1],i,null):he(s[1]),null)},i(s){e||(D(n,s),e=!0)},o(s){H(n,s),e=!1},d(s){n&&n.d(s)}}}function Ze(a){let e,t;return e=new Qe({props:{$$slots:{default:[Je]},$$scope:{ctx:a}}}),{c(){U(e.$$.fragment)},l(n){N(e.$$.fragment,n)},m(n,s){B(e,n,s),t=!0},p(n,[s]){const i={};s&2&&(i.$$scope={dirty:s,ctx:n}),e.$set(i)},i(n){t||(D(e.$$.fragment,n),t=!0)},o(n){H(e.$$.fragment,n),t=!1},d(n){L(e,n)}}}function Ke(a,e,t){let{$$slots:n={},$$scope:s}=e;return a.$$set=i=>{"$$scope"in i&&t(1,s=i.$$scope)},[n,s]}class an extends Q{constructor(e){super(),J(this,e,Ke,Ze,O,{})}}export{an as component,on as universal};

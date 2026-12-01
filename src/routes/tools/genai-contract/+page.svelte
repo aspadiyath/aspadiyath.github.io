@@ -2,6 +2,22 @@
     import Title from "$lib/components/Title.svelte";
     import Tool from "$lib/components/Tool.svelte";
     import RelatedPapers from "$lib/components/RelatedPapers.svelte";
+    import data from '/src/data/genai-contract.json';
+
+    const EMAIL = 'aadarsh@umich.edu';
+    const adoptMail = `mailto:${EMAIL}?subject=${encodeURIComponent('Using the GenAI Contract')}&body=${encodeURIComponent(`Hi Aadarsh,
+
+I'm using (or planning to use) the GenAI Contract.
+
+Name:
+Institution:
+Course (name/number):
+Term(s):
+Link to my adapted version, and what I changed (optional):
+
+List my course publicly on the contract page? (yes / no)
+Add me to the GenAI Contract users mailing list? (yes / no)
+`)}`;
 </script>
 
 <Title text="GenAI Contract" />
@@ -21,21 +37,16 @@
     <p>
         The contract is <strong>non-binding and graded for completion only</strong>. The goal is intentionality, not policing behavior. In our implementation with N=217 students, 58% reported the intervention changed how they thought about GenAI use.
     </p>
+    <p>
+        It draws on self-regulated learning, harm reduction, and implementation intentions; the <a href="#related-paper">paper</a> explains how.
+    </p>
 </section>
 
-<section id="theory" data-toc="Theory">
-    <h2>Theoretical Grounding</h2>
-    <p>The intervention draws from three frameworks:</p>
-    <ul>
-        <li><strong>Self-Regulated Learning (SRL)</strong> — Zimmerman's forethought–performance–self-reflection cycle structures the three reflection checkpoints across the semester.</li>
-        <li><strong>Harm Reduction Philosophy</strong> — Acknowledges that students will use GenAI regardless of rules, and focuses on supporting better decision-making rather than enforcement.</li>
-        <li><strong>Implementation Intentions</strong> — The "if-then" guideline format translates students' goals into concrete, situationally-anchored action plans.</li>
-    </ul>
-</section>
-
-<section id="materials" data-toc>
-    <h2>Materials</h2>
-    <p>The intervention consists of four reflection prompts distributed across eleven weeks:</p>
+<section id="usage" data-toc="How to use it">
+    <h2>How to Use It</h2>
+    <p>
+        The intervention is four reflection prompts across eleven weeks. It sits on top of your course's existing structure, so no assignments need redesigning, and it isn't tied to specific content, so it works in any programming course regardless of language, level, or student population.
+    </p>
 
     <div class="item-list">
         <div class="row">
@@ -75,49 +86,45 @@
     <p class="note">
         Steps 1 and 2 are distributed as a copyable Google Doc. Steps 3 and 4 are distributed as text for students to paste into their existing document, so the contract accumulates as a single document across the semester.
     </p>
-</section>
 
-<section id="homework-header" data-toc="Homework header">
-    <h2>Homework Header Integration</h2>
-    <p>
-        In our Winter 2026 implementation, we added the following prompt to the top of every homework file to keep the contract visible between reflection checkpoints:
-    </p>
-    <div class="boxed code-block">
-        <code># Did your use of GenAI on this assignment align with your goals and guidelines? (yes / mostly / partially / not really / I intentionally adjusted, and why):</code>
-    </div>
-    <p>
-        This was introduced based on Fall 2025 student feedback that the contract was "out of sight, out of mind" between checkpoints.
-    </p>
-</section>
-
-<section id="grading" data-toc>
-    <h2>Grading</h2>
-    <p>
-        Each reflection was worth a small number of completion points (approximately 1.5% of the final grade total). We graded for <strong>completion, never for content</strong>. Students should feel free to write honestly without fear of judgment.
-    </p>
-</section>
-
-<section id="context" data-toc="Course context">
-    <h2>Course Context</h2>
-    <p>
-        This intervention was implemented in an intermediate Python programming course ("Data-Oriented Programming") at the University of Michigan. The course enrolled N=217 students across approximately 60% Information Science majors, 10% Computer Science majors, and 30% from other programs.
-    </p>
-    <p>
-        The intervention sits <strong>on top of the course's existing structure</strong> — it does not require redesigning assignments. GenAI use was permitted; students were asked to cite what they used and how it helped. Two proctored midterm exams assessed programming skills without GenAI access, creating a natural tension the contract helps students navigate.
-    </p>
-</section>
-
-<section id="adaptation" data-toc="Adapting it">
-    <h2>Adapting This Intervention</h2>
-    <p>
-        This intervention is student-centered and not tied to specific course content, making it adaptable to any programming course regardless of language, level, or student population. Key adaptation considerations:
-    </p>
+    <h3>Adapting it to your course</h3>
     <ul>
-        <li>Align reflection checkpoint timing with your assessments (e.g., exams, major projects)</li>
-        <li>Adjust the grading weight to incentivize participation without creating undue pressure</li>
-        <li>Consider adding the homework header or other lightweight reminders between checkpoints to address the "out of sight, out of mind" problem</li>
-        <li>Stress to students that non-use is a valid outcome -- the contract is not a requirement to use GenAI</li>
+        <li><strong>Time the checkpoints to your assessments.</strong> We placed Steps 3 and 4 right after each midterm; exams or major projects work too.</li>
+        <li><strong>Grade for completion, never for content.</strong> We made each reflection worth a few completion points (about 1.5% of the final grade in total), enough to get participation without creating pressure, so students write honestly.</li>
+        <li>
+            <strong>Keep it visible between checkpoints.</strong> After Fall 2025 students said the contract was "out of sight, out of mind," we added this line to the top of every homework file:
+            <div class="boxed code-block">
+                <code># Did your use of GenAI on this assignment align with your goals and guidelines? (yes / mostly / partially / not really / I intentionally adjusted, and why):</code>
+            </div>
+        </li>
+        <li><strong>Make clear that non-use is a valid outcome.</strong> The contract is not a requirement to use GenAI.</li>
     </ul>
+</section>
+
+<section id="community" data-toc="Who uses it">
+    <h2>Who Uses It</h2>
+    <p>
+        Are you using the contract, or thinking about it? Let me know. With your permission I'll list your course here and add you to a low-traffic mailing list of instructors using the contract, where we share what's working and what we've changed.
+    </p>
+    <p>
+        <a class="button accent" href={adoptMail}>I'm using the GenAI Contract</a>
+    </p>
+    <p class="note">This opens a pre-filled email to {EMAIL}.</p>
+
+    <div class="item-list">
+        {#each data.adopters as a}
+            <div class="row">
+                <div class="row-head">
+                    <span><strong>{a.institution}</strong>{#if a.original} <span class="pill accent">original</span>{/if}</span>
+                    <span class="meta">{a.terms}</span>
+                </div>
+                <div class="meta">
+                    {a.course}{#if a.link} · <a href={a.link}>their version</a>{/if}
+                </div>
+                {#if a.changes}<p>{a.changes}</p>{/if}
+            </div>
+        {/each}
+    </div>
 </section>
 
 <section id="citation" data-toc="How to cite">
@@ -128,14 +135,6 @@
         In <em>Proceedings of the 31st ACM Conference on Innovation and Technology in Computer Science Education V.1 (ITiCSE 2026)</em>,
         July 13–15, 2026, Madrid, Spain. ACM, New York, NY, USA, 7 pages.
     </div>
-</section>
-
-<section id="contact" data-toc="Questions">
-    <h2>Questions or Feedback?</h2>
-    <p>
-        If you're using this intervention in your course or have questions about implementation,
-        please reach out to <a href="mailto:aadarsh@umich.edu">aadarsh@umich.edu</a>.
-    </p>
 </section>
 
 </Tool>
