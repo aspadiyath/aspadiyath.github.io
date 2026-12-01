@@ -1,6 +1,7 @@
 <script>
     import Title from "$lib/components/Title.svelte";
     import Tool from "$lib/components/Tool.svelte";
+    import RelatedPapers from "$lib/components/RelatedPapers.svelte";
 </script>
 
 <Title text="GenAI Contract" />
@@ -9,12 +10,7 @@
 
 <section id="related-paper">
     <h2>Related Paper</h2>
-    <ul>
-        <li>
-            <a href="https://dl.acm.org/doi/10.1145/3803400.3809314">Self-Regulated Personal Contracts as a Harm Reduction Approach to Generative AI in Undergraduate Programming Education</a>
-            — ITiCSE 2026
-        </li>
-    </ul>
+    <RelatedPapers tool="genai-contract" />
 </section>
 
 <section id="overview">
@@ -171,22 +167,8 @@
         margin-bottom: 0.5em;
     }
 
-    #related-paper ul {
-        list-style: none;
-        padding-left: 0;
-    }
 
-    #related-paper li {
-        padding-left: 1.5em;
-        position: relative;
-        margin-bottom: 0.8em;
-    }
 
-    #related-paper li::before {
-        content: "📄";
-        position: absolute;
-        left: 0;
-    }
 
     .materials-table {
         width: 100%;

@@ -1,6 +1,7 @@
 <script>
     import Title from "$lib/components/Title.svelte";
     import Tool from "$lib/components/Tool.svelte";
+    import RelatedPapers from "$lib/components/RelatedPapers.svelte";
 </script>
 
 <Title text="Critical Reflection and Agency in Computing Index" />
@@ -9,14 +10,7 @@
 
 <section id="related-papers">
     <h2>Related Papers</h2>
-    <ul>
-        <li>
-            <a href="https://doi.org/10.1145/3706598.3713189">Development of the Critical Reflection and Agency in Computing Index</a> (CHI 2025) 🏅
-        </li>
-        <li>
-            <a href="https://doi.org/10.1145/3702652.3744208">Validation of the Critical Reflection and Agency in Computing Index: Do Computing Ethics Courses Make a Difference?</a> (ICER 2025)
-        </li>
-    </ul>
+    <RelatedPapers tool="critcon-index" />
 </section>
 
 <section id="overview">
@@ -474,22 +468,8 @@
         font-weight: 600;
     }
 
-    #related-papers ul {
-        list-style: none;
-        padding-left: 0;
-    }
 
-    #related-papers li {
-        padding-left: 1.5em;
-        position: relative;
-        margin-bottom: 0.8em;
-    }
 
-    #related-papers li::before {
-        content: "📄";
-        position: absolute;
-        left: 0;
-    }
 
     ul {
         line-height: 1.8;

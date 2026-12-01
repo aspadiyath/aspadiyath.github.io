@@ -3,6 +3,7 @@
     import * as tools_dict from '/src/data/tools.json';
 
     export let paper;
+    export let showTools = true;
 
     $: relatedTools = tools_dict.default.filter(t => t.papers && t.papers.includes(paper.id));
 </script>
@@ -40,7 +41,7 @@
                 <small>{paper.contribution}</small>
             </span>
         {/if}
-        {#if relatedTools.length > 0}
+        {#if showTools && relatedTools.length > 0}
             <br /><small class="related-tool">{#each relatedTools as tool, i}{#if i > 0}, {/if}{tool.type}: <a href={tool.link}>{tool.name}</a>{/each}</small>
         {/if}
     </div>
